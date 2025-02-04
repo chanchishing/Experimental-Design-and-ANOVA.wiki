@@ -72,3 +72,32 @@ Randomization serves several important purposes:
 Imagine a clinical trial testing a new drug:
 - A group of 100 participants is randomly assigned to either the treatment group (receives the drug) or the control group (receives a placebo).
 - Randomization ensures that factors like age, gender, health status, or lifestyle are distributed equally across the two groups. As a result, the study can more reliably determine whether the drug is effective.
+
+<br>
+---
+## Replication in Experimental Design##
+
+In experimental design, **replication** refers to **repeating the experiment or the treatment on multiple subjects or experimental units** to ensure that the results are reliable, consistent, and not due to random chance. It involves applying the same treatment or procedure multiple times, either within the same study or in independent studies.
+
+- Replication ensures that the results of an experiment are consistent and reproducible.  If the same results are observed across multiple replications, it increases confidence that the findings are reliable and not due to random variation or errors.
+- In an experiment, treatments are applied to multiple experimental units (e.g., people, animals, plants, etc.) to observe variability in responses. For example, if you are testing a new fertilizer, you would apply it to multiple plants, not just one, to account for variability among the plants and ensure the results are generalizable.
+- Replication increases the sample size of the experiment, which improves the precision of statistical analyses; It reduces the effect of random errors and increases the power of the study to detect true differences or effects.
+- Replicating an experiment in different settings, with different populations, or under different conditions helps verify whether the results are applicable to a broader range of situations.
+
+### Intra-Study vs. Inter-Study Replication: ###
+- **Intra-Study Replication**: Repeating the treatment within the same experiment by applying it to multiple subjects or experimental units.
+- **Inter-Study Replication**: Repeating the entire experiment in a different study or by different researchers to confirm the findings.
+
+### **Example of Replication in an Experiment**
+**Scenario**:
+- A researcher wants to test whether a new drug lowers blood pressure.
+- **Replication within the study**:
+  - The researcher administers the drug to multiple participants (e.g., 100 people) rather than just one person.
+  - This ensures variability in how individuals respond to the drug is accounted for.
+- **Replication across studies**:
+  - Another researcher conducts the same experiment with a different population (e.g., in a different country or age group) to confirm the findings.
+
+### **Replication vs. Repetition**
+- **Replication**: Refers to conducting the experiment or treatment multiple times, either within the same study or in different studies, to confirm the results.
+- **Repetition**: Refers to repeating the same measurement or procedure on the same experimental unit (e.g., measuring a plant’s height multiple times).
+

@@ -19,6 +19,26 @@ The primary difference between an **experimental study** and an **observational 
 <br>
 
 ---
+## "Treatment" in Experimental Design 
+
+In experimental design, the term **"treatment"** refers to a specific condition, intervention, or procedure that is deliberately applied to participants or experimental units by the researcher. It represents the **independent variable** being manipulated in the study to observe its effect on the **dependent variable** (the outcome being measured).
+
+- Treatment represents what the researcher is trying to test or evaluate.
+- Treatment is the factor or condition that is intentionally changed or applied to one group (the treatment group) while being withheld or altered for another group (e.g., the control group).
+- Treatment is the core aspect of experimentation that allows researchers to investigate cause-and-effect relationships.
+- A study may test **one treatment** (e.g., administering a single drug) or **multiple treatments** (e.g., testing different doses of a drug or comparing two different therapies).
+- Treatments allow researchers to compare different conditions (e.g., treatment vs. no treatment, or one treatment vs. another treatment).
+
+**Example:**
+- Scenario: A researcher wants to study the effect of a new fertilizer on plant growth.
+  - **Treatment**: The new fertilizer is applied to the experimental plants.
+  - **Control Group**: Another set of plants does not receive the treatment (the fertilizer).
+  - **Dependent Variable**: The researcher measures plant growth (e.g., height or yield) to determine the effect of the fertilizer.
+
+<br>
+
+---
+
 ## Randomization in Experimental Design
 
 Randomization in experimental design refers to the process of assigning participants, treatments, or experimental units to different groups (e.g., treatment and control groups) in a way that is completely random. This means that each participant or unit has an equal chance of being assigned to any group. Randomization ensures that the allocation is not influenced by any biases, preferences, or prior knowledge.

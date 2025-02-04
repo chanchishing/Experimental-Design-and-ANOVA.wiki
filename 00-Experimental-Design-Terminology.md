@@ -74,7 +74,9 @@ Imagine a clinical trial testing a new drug:
 - Randomization ensures that factors like age, gender, health status, or lifestyle are distributed equally across the two groups. As a result, the study can more reliably determine whether the drug is effective.
 
 <br>
+
 ---
+
 ## Replication in Experimental Design##
 
 In experimental design, **replication** refers to **repeating the experiment or the treatment on multiple subjects or experimental units** to ensure that the results are reliable, consistent, and not due to random chance. It involves applying the same treatment or procedure multiple times, either within the same study or in independent studies.

@@ -1,3 +1,8 @@
+**ANOVA (Analysis of Variance)** is a statistical method used to compare the means of two or more groups to determine if there are statistically significant differences between them. It try to tell if it is statistically significant that the difference between observed group means is due to randomness in **sampling** or not.
+
+
+
+
 - Mean of a group j in ANOVA, $~\overline{Y_{.j}}$ is: 
 
 $$

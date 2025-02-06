@@ -18,5 +18,13 @@ $$
 
 
 
+- Total Sums of Squares ($TSS$) measures the total variability of data units:
 
+
+$$
+\begin{alignat*}{4}
+&&TSS &=  \sum_{j=1}^{J} \sum_{i=1}^{n_j} (Y_{ij}-\overline{Y_{..}})^2 &&\\
+&& &\text{where }
+\end{alignat*}
+$$
 

@@ -1,9 +1,4 @@
-Mean of a group j, $\overline{Y_{.j}}$ is 
-
-
-$$
-\overline{Y_{.j}} = \frac{1}{n_j} \sum_{i=1}^{n_j} Y_{ij}
-$$
+- Mean of a group j, $~\overline{Y_{.j}}$ is 
 
 $$
 \begin{alignat*}{4}

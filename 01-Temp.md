@@ -44,3 +44,14 @@ $$
 && &\text{between response of a group and the mean of response of that group.} &&\\
 \end{alignat*}
 $$
+
+- It can be shown that TSS of ANOVA is the sum of $SS_{treat}$ and $SS_{resid}$:
+
+$$
+\begin{alignat*}{4}
+&& TSS &= SS_{treat} + SS_{resid} &&\\
+&& &\text{The initial goal of ANOVA is decide if we could detect} &&\\
+&& &\text{a within group signal among the within group noise.} &&\\
+\end{alignat*}
+$$
+

@@ -34,7 +34,7 @@ $$
 $$
 \begin{alignat*}{4}
 &&SS_{treat} &=  \sum_{j=1}^{J} (\overline{Y_{.j}}-\overline{Y_{..}})^2 &&\\
-&& &\text{It is the sum of the square of the difference between group mean of response and grand mean of response} &&\\
-&& &\text{$SS_{treat}$ should be small if treatment group has no (or little) effect on the response variable} &&\\
+&& &\text{It is the sum of the square of the difference between group mean of response and grand mean of response.} &&\\
+&& &\text{$SS_{treat}$ should be small if treatment group has no (or little) effect on the response variable.} &&\\
 \end{alignat*}
 $$

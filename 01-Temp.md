@@ -12,7 +12,7 @@ $$
 $$
 \begin{alignat*}{4}
 &&\overline{Y_{..}} &= \frac{1}{J} \sum_{j=1}^{J} Y_{.j} &&\\
-&& &\text{it is the sum of the square of the difference between each response to the grand mean}
+&& &\text{where }
 \end{alignat*}
 $$
 
@@ -24,7 +24,7 @@ $$
 $$
 \begin{alignat*}{4}
 &&TSS &=  \sum_{j=1}^{J} \sum_{i=1}^{n_j} (Y_{ij}-\overline{Y_{..}})^2 &&\\
-&& &\text{where }
+&& &\text{it is the sum of the square of the difference between each response to the grand mean}
 \end{alignat*}
 $$
 

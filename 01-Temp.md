@@ -12,7 +12,7 @@ $$
 $$
 \begin{alignat*}{4}
 &&\overline{Y_{..}} &= \frac{1}{J} \sum_{j=1}^{J} Y_{.j} &&\\
-&& &\text{where $Y_{ij}$ is the $i$-th observation in group $j$ and $n_j$ is the number of observations in group $j$}
+&& &\text{where $J$ is the number of groups in the study and $Y_{.j}$ is the mean of group $j$}
 \end{alignat*}
 $$
 

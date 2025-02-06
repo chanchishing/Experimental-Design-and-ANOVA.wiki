@@ -16,10 +16,7 @@ $$
 \end{alignat*}
 $$
 
-
-
 - Total Sums of Squares ($TSS$) measures the total variability of data units:
-
 
 $$
 \begin{alignat*}{4}
@@ -30,11 +27,20 @@ $$
 
 - Treatment Sums of Squares ($SS_{treat}$) measures the variability between group:
 
-
 $$
 \begin{alignat*}{4}
 &&SS_{treat} &=  \sum_{j=1}^{J} (\overline{Y_{.j}}-\overline{Y_{..}})^2 &&\\
 && &\text{It is the sum of the square of the difference between group mean of response and grand mean of response.} &&\\
 && &\text{$SS_{treat}$ should be small if treatment group has no (or little) effect on the response variable.} &&\\
+\end{alignat*}
+$$
+
+- Residue Sums of Squares ($SS_{resid}$) measures the variability within a group:
+
+$$
+\begin{alignat*}{4}
+&&SS_{resid} &=  \sum_{i=1}^{n_j} (Y_{ij}-\overline{Y_{.j}})^2 &&\text{for a fixed $j$}\\
+&& &\text{It is the sum of the square of the difference between response of a group  and the mean of response of the group.} &&\\
+&& &\text{} &&\\
 \end{alignat*}
 $$

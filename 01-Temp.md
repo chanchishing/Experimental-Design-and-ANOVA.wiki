@@ -7,7 +7,7 @@ $$
 \end{alignat*}
 $$
 
-- Grand mean, $~\overline{Y_{..}}$ is the overall mean of all the observations across all groups:
+- Grand mean, $~\overline{Y_{..}}$ is the overall mean of all the observations across all groups and can be calculated based on all the group means:
 
 $$
 \begin{alignat*}{4}

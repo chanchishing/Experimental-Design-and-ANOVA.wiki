@@ -35,12 +35,12 @@ $$
 \end{alignat*}
 $$
 
-- Residue Sums of Squares ($SS_{resid}$) measures the variability within a group:
+- Residue Sums of Squares ($SS_{resid}$) of a group measures the variability within a particular group:
 
 $$
 \begin{alignat*}{4}
-&&SS_{resid} &=  \sum_{i=1}^{n_j} (Y_{ij}-\overline{Y_{.j}})^2 &&\text{for a fixed $j$}\\
-&& &\text{It is the sum of the square of the difference between response of a group  and the mean of response of the group.} &&\\
-&& &\text{} &&\\
+&&SS_{resid} &=  \sum_{i=1}^{n_j} (Y_{ij}-\overline{Y_{.j}})^2 &&\\
+&& &\text{For a fixed $j$, $SS_{resid}$ is the sum of the square of the difference} &&\\
+&& &\text{between response of a group and the mean of response of that group.} &&\\
 \end{alignat*}
 $$

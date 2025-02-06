@@ -12,7 +12,7 @@ $$
 $$
 \begin{alignat*}{4}
 &&\overline{Y_{..}} &= \frac{1}{J} \sum_{j=1}^{J} Y_{.j} &&\\
-&& &\text{where $J$ is the number of groups in the ANOVA study and $Y_{.j}$ is the mean of group $j$}
+&& &\text{it is the sum of the square of the difference between each response to the grand mean}
 \end{alignat*}
 $$
 

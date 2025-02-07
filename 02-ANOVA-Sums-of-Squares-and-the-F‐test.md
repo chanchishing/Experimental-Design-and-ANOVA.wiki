@@ -7,3 +7,16 @@ $$
 && &\text{is the total number of observations of all groups} &&\\
 \end{alignat*}
 $$ 
+
+When F is large it means the variability of mean between group is much bigger than the variability within group, therefore this give us a reason to believe the difference mean between group is due to the grouping rather than randomness in sampling.
+
+Put it to hypothesis testing, we can let:
+
+$$
+\begin{alignat*}{4}
+&& H_0 &: \text{There is no difference across groups} && vs\\
+&& H_1 &: \text{There are some differences across groups} &&\\
+\end{alignat*}
+$$ 
+
+If our sample have a $F$ value large enough to give a p-value smaller than our predefined significant level $\alpha$ (usually=$0.05$), we have significant statistical evidence to reject $H_0$ to accept $H_1$.

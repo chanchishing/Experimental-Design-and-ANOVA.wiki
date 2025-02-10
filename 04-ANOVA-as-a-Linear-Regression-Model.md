@@ -15,7 +15,7 @@ The ANOVA model can be written as a linear regression model:
 
 $$
 \begin{alignat*}{4}
-&&y_i &= \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \epsilon_i && \\
+&&y_i &= \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_j x_{ij} + \epsilon_i && \\
 &&\text{where}    &\text{$y_i$ is the response variable for the $i$ -th observation} && \\
 &&    &\text{$x_{ij}$ are indicator (dummy) variables for the group membership}  && \\
 &&    &\text{$\beta_0$ is the mean response for the baseline group}  && \\

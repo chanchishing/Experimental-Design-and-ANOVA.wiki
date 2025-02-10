@@ -23,10 +23,10 @@ $$
 \end{alignat*}
 $$
 
-Write the above equation for all the $n$ observations in matrix and vectors form: 
+Write out the above equation for all the $n$ observations in matrix and vectors form: 
 
 $$
-  \begin{alignat*}{5}
+\begin{alignat*}{5}
         ~~~~\vec{y}          &=& ~~~~~~~~~~~~~~~~~~~~~~~~~ X                  & ~~~~~ \vec{\beta} & + & ~~~~~ \vec{\epsilon} &\\
         \begin{pmatrix}
            y_{1} \\
@@ -49,8 +49,12 @@ $$
                                                                        \vdots \\
                                                                        \epsilon_{n}
                                                                      \end{pmatrix} & \\
-  \end{alignat*}
+\end{alignat*}
 $$
+
+Recall from Linear Regression that we can find $\widehat{\vec{\beta}}$ by finding the inverse of $X^TX$:
+
+
 
 ### 3. **Group Means**
 The expected value (mean) of \(y_i\) for each group can be computed as:

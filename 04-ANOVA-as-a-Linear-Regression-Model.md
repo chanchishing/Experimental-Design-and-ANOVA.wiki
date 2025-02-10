@@ -1,27 +1,27 @@
 ### 1. **ANOVA Model Setup**
 
+#### **Basline Group**
+In ANOVA, researchers often conceptually treat one group as the reference for interpreting results. For example, in an experiment with a control group and multiple treatment groups, the control group is often considered the "baseline" or reference group.
+The goal might be to see how the treatment groups differ from this baseline.
+
 #### **Indicator Variables**
 In ANOVA, we use **indicator (dummy)** variables to encode group membership. For $j=1, \dots, J$, $J$ is the no. of groups:
 - $x_{ij} = 1$ if observation $i$ belongs to group $j$; otherwize $x_{ij} = 0$.
 
-The baseline group is the group for which all \(x_{ij} = 0\) (i.e., it is not represented by any of the dummy variables).
-
-Thus:
-- If $i$ belongs to the baseline group, $y_i = \beta_0 + \epsilon_i$.
-- If $i$ belongs to the $j$-th group, $y_i = \beta_0 + \beta_j + \epsilon_i$
+The baseline group is the group for which all $x_{ij} = 0$ (i.e., it is not represented by any of the dummy variables).
 
 #### **ANOVA as Linear Regression Model**
 The ANOVA model can be written as a linear regression model:
 
 $$
 \begin{alignat*}{4}
-&&y_i &= \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \epsilon_i &&\text{where}\\
-&&    &\text{$y_i$ is the response variable for the $i$ -th observation} && \\
+&&y_i &= \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \epsilon_i && \\
+&&\text{where}    &\text{$y_i$ is the response variable for the $i$ -th observation} && \\
 &&    &\text{$x_{ij}$ are indicator (dummy) variables for the group membership}  && \\
 &&    &\text{$\beta_0$ is the mean response for the baseline group}  && \\
+&&    &\text{$\epsilon_i$ is assumed to be randomness of observation and is normally distributed i.e. $\epsilon_i \sim N(0,\sigma^2)$}  && \\
 \end{alignat*}
 $$
-
 
 
 ### 3. **Group Means**

@@ -1,17 +1,14 @@
 ### 1. **ANOVA Model Setup**
 
 #### **Indicator Variables**
-In ANOVA, we use **indicator (dummy)** variables to encode group membership. For \(j = 1, \dots, p\):
-- \(x_{ij} = 1\) if observation \(i\) belongs to group \(j\).
-- \(x_{ij} = 0\) otherwise.
+In ANOVA, we use **indicator (dummy)** variables to encode group membership. For $j=1, \dots, J$, $J$ is the no. of groups:
+- $x_{ij} = 1$ if observation $i$ belongs to group $j$; otherwize $x_{ij} = 0$.
 
 The baseline group is the group for which all \(x_{ij} = 0\) (i.e., it is not represented by any of the dummy variables).
 
 Thus:
-- If \(i\) belongs to the baseline group, \(y_i = \beta_0 + \epsilon_i\).
-- If \(i\) belongs to the \(j\)-th group, \(y_i = \beta_0 + \beta_j + \epsilon_i\).
-
-
+- If $i$ belongs to the baseline group, $y_i = \beta_0 + \epsilon_i$.
+- If $i$ belongs to the $j$-th group, $y_i = \beta_0 + \beta_j + \epsilon_i$
 
 #### **ANOVA as Linear Regression Model**
 The ANOVA model can be written as a linear regression model:

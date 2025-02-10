@@ -1,0 +1,52 @@
+### 1. **ANOVA Model Setup**
+The ANOVA model can be written as a linear regression model:
+
+$$
+y_i = \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \epsilon_i,
+$$
+
+where:
+- \(y_i\) is the response variable for the \(i\)-th observation.
+- \(x_{ij}\) are indicator (dummy) variables for the group membership.
+- \(\beta_0\) is the mean response for the baseline group.
+- \(\beta_j\) (for \(j = 1, \dots, p\)) represents the effect of the \(j\)-th group relative to the baseline group.
+
+---
+
+### 2. **Indicator Variables**
+In ANOVA, we use indicator (dummy) variables to encode group membership. For \(j = 1, \dots, p\):
+- \(x_{ij} = 1\) if observation \(i\) belongs to group \(j\).
+- \(x_{ij} = 0\) otherwise.
+
+The baseline group is the group for which all \(x_{ij} = 0\) (i.e., it is not represented by any of the dummy variables).
+
+Thus:
+- If \(i\) belongs to the baseline group, \(y_i = \beta_0 + \epsilon_i\).
+- If \(i\) belongs to the \(j\)-th group, \(y_i = \beta_0 + \beta_j + \epsilon_i\).
+
+---
+
+### 3. **Group Means**
+The expected value (mean) of \(y_i\) for each group can be computed as:
+- For the baseline group: \(\mathbb{E}[y_i] = \beta_0\),
+- For the \(j\)-th group: \(\mathbb{E}[y_i] = \beta_0 + \beta_j\).
+
+Thus, the difference between the expected mean of the \(j\)-th group and the baseline group is:
+
+\[
+\mathbb{E}[y_i \,|\, \text{group } j] - \mathbb{E}[y_i \,|\, \text{baseline group}] = (\beta_0 + \beta_j) - \beta_0 = \beta_j.
+\]
+
+---
+
+### 4. **Interpretation of \(\hat{\beta}_j\)**
+The coefficient \(\hat{\beta}_j\) (the estimated value of \(\beta_j\)) represents the estimated difference in the mean response between the baseline group and the \(j\)-th group. 
+
+This is why \(\hat{\beta}_j\) is interpreted as the expected change in the mean of the response from the baseline group to the \(j\)-th group.
+
+---
+
+### 5. **Key Assumptions**
+This interpretation holds under the assumptions of the ANOVA model, particularly:
+- The relationship between the response and the predictors is linear.
+- The residuals (\(\epsilon_i\)) are independent and identically distributed with mean 0 and constant variance (\(\sigma^2\)).

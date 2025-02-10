@@ -13,7 +13,7 @@ Thus:
 
 
 
-
+#### **ANOVA as Linear Regression Model**
 The ANOVA model can be written as a linear regression model:
 
 $$

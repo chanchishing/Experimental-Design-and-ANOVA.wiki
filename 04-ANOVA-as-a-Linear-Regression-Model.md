@@ -11,7 +11,7 @@ In ANOVA, we use **indicator (dummy)** variables to encode group membership. For
 The baseline group is the group for which all $x_{ij} = 0$ (i.e., it is not represented by any of the dummy variables).
 
 #### **ANOVA as Linear Regression Model**
-The ANOVA model can be written as a linear regression model:
+The ANOVA model can be written as a linear regression model for the $i$-th observation:
 
 $$
 \begin{alignat*}{4}
@@ -23,6 +23,34 @@ $$
 \end{alignat*}
 $$
 
+Write the above equation for all the $n$ observations in matrix and vectors form: 
+
+$$
+  \begin{alignat*}{5}
+        ~~~~\vec{y}          &=& ~~~~~~~~~~~~~~~~~~~~~~~~~ X                  & ~~~~~ \vec{\beta} & + & ~~~~~ \vec{\epsilon} &\\
+        \begin{pmatrix}
+           y_{1} \\
+           y_{2} \\
+           \vdots \\
+           y_{n}
+         \end{pmatrix} &=& \begin{pmatrix} 
+                           1 ~~~ x_{1,1} ~~~ x_{1,2} ~~ \cdots ~~~ x_{1,j} \\
+                           1 ~~~ x_{2,1} ~~~ x_{2,2} ~~ \cdots ~~~ x_{2,j}\\
+                           ~ \vdots  ~~~ \vdots  ~~ \vdots ~~ \ddots ~~~ \vdots \\
+                           1 ~~~ x_{n,1} ~~~ x_{n,2} ~~ \cdots ~~~ x_{n,j}\\ 
+                           \end{pmatrix}    & \begin{pmatrix}
+                                                  \beta_{0} \\
+                                                  \beta_{1} \\
+                                                  \vdots \\
+                                                  \beta_{j}
+                                               \end{pmatrix} & + &  \begin{pmatrix}
+                                                                       \epsilon_{0} \\
+                                                                       \epsilon_{1} \\
+                                                                       \vdots \\
+                                                                       \epsilon_{n}
+                                                                     \end{pmatrix} & \\
+  \end{alignat*}
+$$
 
 ### 3. **Group Means**
 The expected value (mean) of \(y_i\) for each group can be computed as:

@@ -1,17 +1,18 @@
+
+
+
 ### 1. **ANOVA Model Setup**
 The ANOVA model can be written as a linear regression model:
 
 $$
-y_i = \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \epsilon_i,
+\begin{alignat*}{4}
+&&y_i &= \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \epsilon_i &&\text{where}\\
+&&    &\text{$y_i$ is the response variable for the $i$ -th observation} && \\
+&&    &\text{$x_{ij}$ are indicator (dummy) variables for the group membership}  && \\
+&&    &\text{$\beta_0$ is the mean response for the baseline group}  && \\
+\end{alignat*}
 $$
 
-where:
-- \(y_i\) is the response variable for the \(i\)-th observation.
-- \(x_{ij}\) are indicator (dummy) variables for the group membership.
-- \(\beta_0\) is the mean response for the baseline group.
-- \(\beta_j\) (for \(j = 1, \dots, p\)) represents the effect of the \(j\)-th group relative to the baseline group.
-
----
 
 ### 2. **Indicator Variables**
 In ANOVA, we use indicator (dummy) variables to encode group membership. For \(j = 1, \dots, p\):

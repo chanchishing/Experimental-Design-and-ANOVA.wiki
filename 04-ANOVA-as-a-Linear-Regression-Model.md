@@ -52,8 +52,14 @@ $$
 \end{alignat*}
 $$
 
-Recall from Linear Regression that we can find $\widehat{\vec{\beta}}$ by finding the inverse of $X^TX$:
+Recall the [Least Square Solution]() of Linear Regression that we can find $\widehat{\vec{\beta}}$ by finding the inverse of $X^TX$:
 
+$$
+\begin{alignat*}{4}
+&& X^TX\widehat{\vec{\beta}}  &= X^T\vec{y}  && \text{Normal Equation}\\
+&& \widehat{\vec{\beta}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Assume inverse of }X^TX\text{ exist}\\
+\end{alignat*}
+$$
 
 
 ### 3. **Group Means**

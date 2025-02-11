@@ -95,27 +95,14 @@ Typically researcher will choose to remove the **Baseline Group** from $X$.  Thi
 - The coefficients for the remaining dummy variables represent the difference in the outcome between each category and the base group.
 
 
-### **Group Means**
-The expected value (mean) of reponse,$\overline{y}_j$ for each group can be computed as:
-- For the baseline group: $\overline{y_0} = \beta_0$
-- For the $j$-th group: $\overline{y}_j = \beta_0 + \beta_j$
+### **Estimated Mean of Response of different group**
+- For the baseline group: $\widehat{y}_{baseline~group} = \widehat{\beta}_0$
+- For the $j$-th group: $\widehat{y}_j = \widehat{\beta}_0 + \widehat{\beta}_j$
 
-Thus, the difference between the expected mean of the \(j\)-th group and the baseline group is:
+Thus, the difference between the expected mean of the $j$-th group and the baseline group is $\widehat{\beta}_j$.  The coefficient $\widehat{\beta}_j$ (the estimated value of $\beta_j$) represents the estimated difference in the mean response between the baseline group and the $j$-th group. 
 
-\[
-\mathbb{E}[y_i \,|\, \text{group } j] - \mathbb{E}[y_i \,|\, \text{baseline group}] = (\beta_0 + \beta_j) - \beta_0 = \beta_j.
-\]
 
----
-
-### 4. **Interpretation of \(\hat{\beta}_j\)**
-The coefficient \(\hat{\beta}_j\) (the estimated value of \(\beta_j\)) represents the estimated difference in the mean response between the baseline group and the \(j\)-th group. 
-
-This is why \(\hat{\beta}_j\) is interpreted as the expected change in the mean of the response from the baseline group to the \(j\)-th group.
-
----
-
-### 5. **Key Assumptions**
+### **Key Assumptions**
 This interpretation holds under the assumptions of the ANOVA model, particularly:
 - The relationship between the response and the predictors is linear.
-- The residuals (\(\epsilon_i\)) are independent and identically distributed with mean 0 and constant variance (\(\sigma^2\)).
+- The residuals $\epsilon_i$ are independent and identically distributed with mean 0 and constant variance $\sigma^2$.

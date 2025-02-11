@@ -56,7 +56,7 @@ Recall the [Least Square Solution](https://github.com/chanchishing/Linear-Regres
 
 $$
 \begin{alignat*}{4}
-&& \widehat{\vec{\beta}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Assume inverse of }X^TX\text{ exist}\\
+&& \widehat{\vec{\beta}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{;assume $(X^TX)^{-1}$ exist}\\
 \end{alignat*}
 $$
 

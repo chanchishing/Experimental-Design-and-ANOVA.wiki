@@ -105,4 +105,4 @@ Thus, the difference between the expected mean of the $j$-th group and the basel
 ### **Key Assumptions**
 This interpretation holds under the assumptions of the ANOVA model, particularly:
 - The relationship between the response and the predictors is linear.
-- The residuals $\epsilon_i$ are independent and identically distributed with mean 0 and constant variance $\sigma^2$.
+- The residuals $\epsilon_i$ are independent and identical normally distributed with mean 0 and constant variance $\sigma^2$.

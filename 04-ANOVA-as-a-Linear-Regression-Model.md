@@ -89,7 +89,7 @@ $$
 \end{alignat*}
 $$
 
-Typically researcher will choose to remove the **baseline group** from $X$.  This allows the remaining dummy variable coefficients to be interpreted as effects relative to the base group, which is intuitive and meaningful in most research contexts.
+Typically researcher will choose to remove the **Baseline Group** from $X$.  This allows the remaining dummy variable coefficients to be interpreted as effects relative to the base group, which is intuitive and meaningful in most research contexts.
 
 - The intercept (constant term) in the model represents the outcome value for the base group (assuming all other predictors are zero).
 - The coefficients for the remaining dummy variables represent the difference in the outcome between each category and the base group.

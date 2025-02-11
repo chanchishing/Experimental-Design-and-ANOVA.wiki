@@ -27,7 +27,7 @@ Write out the above equation for all the $n$ observations in matrix and vectors 
 
 $$
 \begin{alignat*}{5}
-        ~~~~\vec{y}          &=& X~~~~~~~~~~~~~~~~~~~~ & ~~~~~ \vec{\beta} & + & ~~~~~ \vec{\epsilon} &\\
+        \vec{y}~~~~          &=& X~~~~~~~~~~~~~~~~~~~~ & ~~~~~ \vec{\beta} & + & ~~~~~ \vec{\epsilon} &\\
         \begin{pmatrix}
            y_{1} \\
            y_{2} \\

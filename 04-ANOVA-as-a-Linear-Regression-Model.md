@@ -52,6 +52,38 @@ $$
 \end{alignat*}
 $$
 
+$$
+\begin{alignat*}{3}
+    \vec{y} &= X \vec{\beta} + \vec{\epsilon}, \\
+    \begin{pmatrix}
+        y_{1} \\
+        y_{2} \\
+        \vdots \\
+        y_{n}
+    \end{pmatrix} 
+    &= 
+    \begin{pmatrix} 
+        1 & x_{1,1} & x_{1,2} & \cdots & x_{1,j} \\
+        1 & x_{2,1} & x_{2,2} & \cdots & x_{2,j} \\
+        \vdots & \vdots & \vdots & \ddots & \vdots \\
+        1 & x_{n,1} & x_{n,2} & \cdots & x_{n,j}
+    \end{pmatrix} 
+    \begin{pmatrix}
+        \beta_{0} \\
+        \beta_{1} \\
+        \vdots \\
+        \beta_{j}
+    \end{pmatrix} 
+    + 
+    \begin{pmatrix}
+        \epsilon_{1} \\
+        \epsilon_{2} \\
+        \vdots \\
+        \epsilon_{n}
+    \end{pmatrix}.
+\end{alignat*}
+$$
+
 Recall the [Least Square Solution](https://github.com/chanchishing/Linear-Regression/wiki/01-Linear-Regression-Model#least-square) of Linear Regression that we can find :
 
 $$

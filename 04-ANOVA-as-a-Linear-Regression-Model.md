@@ -52,7 +52,7 @@ $$
 \end{alignat*}
 $$
 
-Recall the [Least Square Solution](https://github.com/chanchishing/Linear-Regression/wiki/01-Linear-Regression-Model#least-square) of Linear Regression that we can find $\widehat{\vec{\beta}}$ by finding the inverse of $X^TX$:
+Recall the [Least Square Solution](https://github.com/chanchishing/Linear-Regression/wiki/01-Linear-Regression-Model#least-square) of Linear Regression that we can find :
 
 $$
 \begin{alignat*}{4}

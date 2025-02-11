@@ -60,7 +60,34 @@ $$
 \end{alignat*}
 $$
 
-Note: if we encode all $J$ dummy variable into X with all 1's in the intercept term in column 1 of X, this introduces perfect multicollinearity — the intercept column is linearly dependent on the dummy variable columns (as only a single $X_{ij}$ in a row will be 1).  $(X^TX)^{-1}$ will not exists.
+Note: if we encode all $J$ dummy variable into $X$ with all 1's in the intercept term in column 1 of $X$, this introduces perfect multicollinearity — the intercept column is linearly dependent on the dummy variable columns (as only a single $X_{ij}$ in a row will be 1).  $(X^TX)^{-1}$ will not exists.  To aovid this situation in ANOVA, 1 of the dummy variables will be removed from $X$, the ANOVA equation will  becomes:
+
+$$
+\begin{alignat*}{5}
+        \vec{y}~~~~          &=& X~~~~~~~~~~~~~~~~~~~~ & ~~~~~ \vec{\beta} & + & ~~~~~ \vec{\epsilon} &\\
+        \begin{pmatrix}
+           y_{1} \\
+           y_{2} \\
+           \vdots \\
+           y_{n}
+         \end{pmatrix} &=& \begin{pmatrix} 
+                           1 ~~~ x_{1,1} ~~~ x_{1,2} ~~ \cdots ~~~ x_{1,J-1} \\
+                           1 ~~~ x_{2,1} ~~~ x_{2,2} ~~ \cdots ~~~ x_{2,J-1}\\
+                           ~ \vdots  ~~~ \vdots  ~~ \vdots ~~ \ddots ~~~ \vdots \\
+                           1 ~~~ x_{n,1} ~~~ x_{n,2} ~~ \cdots ~~~ x_{n,J-1}\\ 
+                           \end{pmatrix}    & \begin{pmatrix}
+                                                  \beta_{0} \\
+                                                  \beta_{1} \\
+                                                  \vdots \\
+                                                  \beta_{J-1}
+                                               \end{pmatrix} & + &  \begin{pmatrix}
+                                                                       \epsilon_{0} \\
+                                                                       \epsilon_{1} \\
+                                                                       \vdots \\
+                                                                       \epsilon_{n}
+                                                                     \end{pmatrix} & \\
+\end{alignat*}
+$$
 
 ### 3. **Group Means**
 The expected value (mean) of \(y_i\) for each group can be computed as:

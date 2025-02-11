@@ -1,4 +1,4 @@
-### 1. **ANOVA Model Setup**
+### **ANOVA and Linear Regression**
 
 #### **Basline Group**
 In ANOVA, researchers often conceptually treat one group as the reference for interpreting results. For example, in an experiment with a control group and multiple treatment groups, the control group is often considered the "baseline" or reference group.
@@ -95,10 +95,10 @@ Typically researcher will choose to remove the **Baseline Group** from $X$.  Thi
 - The coefficients for the remaining dummy variables represent the difference in the outcome between each category and the base group.
 
 
-### 3. **Group Means**
-The expected value (mean) of \(y_i\) for each group can be computed as:
-- For the baseline group: \(\mathbb{E}[y_i] = \beta_0\),
-- For the \(j\)-th group: \(\mathbb{E}[y_i] = \beta_0 + \beta_j\).
+### **Group Means**
+The expected value (mean) of reponse,$\overline{y}_j$ for each group can be computed as:
+- For the baseline group: $\overline{y_0} = \beta_0$
+- For the $j$-th group: $\overline{y}_j = \beta_0 + \beta_j$
 
 Thus, the difference between the expected mean of the \(j\)-th group and the baseline group is:
 

@@ -52,7 +52,7 @@ $$
 \end{alignat*}
 $$
 
-Recall the [Least Square Solution](https://github.com/chanchishing/Linear-Regression/wiki/01-Linear-Regression-Model#least-square) of Linear Regression that we can find $\widehat{\vec{\beta}}$ by finding the inverse of $X^TX$:
+Recall the [Least Square Solution](https://github.com/chanchishing/Linear-Regression/wiki/01-Linear-Regression-Model#least-square) of Linear Regression that we can find $\widehat{\vec{\beta}}$ by finding the inverse of $(X^TX)$:
 
 $$
 \begin{alignat*}{4}
@@ -60,6 +60,7 @@ $$
 \end{alignat*}
 $$
 
+Note: if we encode all $J$ dummy variable into X with all 1's in the intercept term in column 1 of X, this introduces perfect multicollinearity — the intercept column is linearly dependent on the dummy variable columns (as only a single $X_{ij}$ in a row will be 1).  $(X^TX)^{-1}$ will not exists.
 
 ### 3. **Group Means**
 The expected value (mean) of \(y_i\) for each group can be computed as:

@@ -96,7 +96,7 @@ Typically researcher will choose to remove the **Baseline Group** from $X$.  The
 
 ### **Estimated Mean of Response of different group**
 - For the baseline group: $\widehat{y}_{baseline~group} = \widehat{\beta}_0$
-- For the $j$-th group: $\widehat{y}_j = \widehat{\beta}_0 + \widehat{\beta}_j$
+- For the other $J-1$ non-baseline group,: $\widehat{y}_j = \widehat{\beta}_0 + \widehat{\beta}_j$
 
 Thus, the difference between the expected mean of the $j$-th group and the baseline group is $\widehat{\beta}_j$.  The coefficient $\widehat{\beta}_j$ (the estimated value of $\beta_j$) represents the estimated difference in the mean response between the baseline group and the $j$-th group. 
 

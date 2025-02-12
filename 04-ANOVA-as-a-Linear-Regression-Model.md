@@ -8,7 +8,6 @@ The goal might be to see how the treatment groups differ from this baseline.
 In ANOVA, we use **indicator (dummy)** variables to encode group membership. For $j=1, \dots, J$, $J$ is the no. of groups:
 - $x_{ij} = 1$ if observation $i$ belongs to group $j$; otherwize $x_{ij} = 0$.
 
-The baseline group is the group for which all $x_{ij} = 0$ (i.e., it is not represented by any of the dummy variables).
 
 #### **ANOVA as Linear Regression Model**
 The ANOVA model can be written as a linear regression model for the $i$-th observation:
@@ -89,7 +88,7 @@ $$
 \end{alignat*}
 $$
 
-Typically researcher will choose to remove the **Baseline Group** from $X$.  This allows the remaining dummy variable coefficients to be interpreted as effects relative to the base group, which is intuitive and meaningful in most research contexts.
+Typically researcher will choose to remove the **Baseline Group** from $X$.  The baseline group is the group for which all $x_{ij} = 0$ (i.e., it is not represented by any of the dummy variables).  This allows the remaining dummy variable coefficients to be interpreted as effects relative to the base group, which is intuitive and meaningful in most research contexts.
 
 - The intercept (constant term) in the model represents the outcome value for the base group (all other predictors are zero).
 - The coefficients for the remaining dummy variables represent the difference in the outcome between each category and the base group.

@@ -11,7 +11,13 @@ ANCOVA (Analysis of Covariance) blends ANOVA and regression. It's used to compar
 
 $$
 \begin{alignat*}{4}
-&&y_i &= \beta_0 + \beta_1 z_{i1} + \beta_2 z_{i2} + \dots + \beta_j x_{ij} + \epsilon_i && \\
+\begin{alignat*}{4}
+&&y_i &= \beta_0 + \beta_1 z_{i1} + \beta_2 z_{i2} + \dots + \beta_j z_{ij} + \epsilon_i && \\
+&&\text{where}    &\text{$y_i$ is the response variable for the $i$ -th observation} && \\
+&&    &\text{$z_{ij}$ are indicator (dummy) variables for the group membership}  && \\
+&&    &\text{$\beta_0$ is the mean response for the baseline group}  && \\
+&&    &\text{$\epsilon_i$ is assumed to be randomness of observation and is normally distributed i.e. $\epsilon_i \sim N(0,\sigma^2)$}  && \\
+\end{alignat*}
 \end{alignat*}
 $$
 

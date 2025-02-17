@@ -28,15 +28,15 @@ $$
 This model assume there is no **interaction** between treatment group and the covariate.  The relationship between the covariate $x$ and the response variable $y$ is the same for both treatment groups (the base group and the non-base group). In other words, the lines representing the relationship between $x$ and $y$ for each group has the same slope $\beta_2$ therefore they are parallel.
 
 
-###ANCOVA with Interaction###
+### ANCOVA with Interaction ###
 
 **Model:**
 
-To check if there is **Interaction** effect, we could modify the ANCOVA model as follow:
+To check if there is **Interaction** effect, we could add an interaction term to the ANCOVA model as follow:
 
 $$
 \begin{alignat*}{4}
-&&y_i &= \beta_0 + \beta_1 z_{i} + \beta_2 x_{i} + \epsilon_i && \\
+&&y_i &= \beta_0 + \beta_1 z_{i} + \beta_2 x_{i} + \beta_3 z_{i}x_{i}+\epsilon_i && \\
 &&\text{where}    &\text{} && \\
 \end{alignat*}
 $$

@@ -2,12 +2,25 @@
 
 The differences across groups depend on the values of the continuous covariate, and that's called an interaction.
 
+## ANCOVA ##
+ANCOVA (Analysis of Covariance) blends ANOVA and regression. It's used to compare means of a dependent variable (DV) across different groups (categorical independent variable/factor) while statistically controlling for the influence of one or more continuous variables (covariates). This control helps to reduce error variance and increase the power of the test for group differences.
+
+1. Standard ANCOVA (No Interaction)
+
+Model:
+
+
+Y_ij = μ + α_i + βX_ij + ε_ij
+Y_ij: DV for the jth individual in the ith group.
+μ: Overall grand mean.
+α_i: Effect of the ith level of the categorical independent variable (group effect). Difference between the ith group's mean and a reference group's mean.
+β: The common slope of the relationship between the covariate (X) and the DV. This assumes the relationship is the same across all groups (no interaction).
+X_ij: Covariate value for the jth individual in the ith group.
+ε_ij: Random error, assumed to be normally distributed with mean 0 and constant variance.
 
 
 
-Okay, let's break down how to perform an ANCOVA (Analysis of Covariance) with an interaction term in R, focusing on the model parameters and the interpretation of the statistical tests.
-
-**ANCOVA: The Big Picture**
+**ANCOVA with Interaction**
 
 ANCOVA is a powerful statistical technique that combines elements of ANOVA (Analysis of Variance) and regression. It's used when you want to compare the means of a dependent variable (DV) across different groups (defined by a categorical independent variable, or factor) while controlling for the influence of one or more continuous variables (covariates).  The interaction term allows us to examine whether the relationship between the covariate and the DV *differs* across the groups.
 

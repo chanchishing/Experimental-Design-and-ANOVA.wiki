@@ -9,26 +9,24 @@ ANCOVA (Analysis of Covariance) blends ANOVA and regression. It's used to compar
 
 **Model:**
 
-For illustration purpose , the mode below describe a ANCOVA model of a treatment group of 2 levels and 1 continuous covariate variable.  The model can be extend with more treatment group level and additional covariates. 
+For illustration purpose , the model below describe a ANCOVA model of a treatment group of 2 levels and 1 continuous covariate variable.  (The model can be extend with more treatment group level and additional covariates.) 
 
 $$
 \begin{alignat*}{4}
-&&y_i &= \beta_0 + \beta_1 z_{i1} + \beta_2 z_{i2} + \dots + \beta_j z_{ij} + \epsilon_i && \\
+&&y_i &= \beta_0 + \beta_1 z_{i} + \beta_2 x_{i} + \epsilon_i && \\
 &&\text{where}    &\text{$y_i$ is the response variable for the $i$ -th observation} && \\
-&&    &\text{$z_{ij}$ are indicator (dummy) variables for the group membership similar to ANOVA} && \\
-&&    &\text{$x_{ij}$ are continuous (covariates) variables that influence the response} && \\
-&&    &\text{$\beta_0$ is the mean response for the baseline group}  && \\
+&&    &\text{$z_{i}$ is the indicator (dummy) variables for the non-base group similar to ANOVA} && \\
+&&    &\text{$x_{i}$ ist the continuous (covariates) variables that influence the response} && \\
 &&    &\text{$\epsilon_i$ is assumed to be randomness of observation and is normally distributed i.e. $\epsilon_i \sim N(0,\sigma^2)$}  && \\
+&&    &\text{$\beta_0$ is the mean response for the baseline group}  && \\
+&&    &\text{$\beta_1$ is the adjusted difference in the mean response between the non-base group and the base group controlling (holding constant value) the covariate $x_i$} && \\
+&&    &\text{$\beta_2$ is the change in mean response for a one-unit increase in the covariate $x_i$, holding the treatment group constant} && \\
 \end{alignat*}
 $$
 
-Y_ij = μ + α_i + βX_ij + ε_ij
-Y_ij: DV for the jth individual in the ith group.
-μ: Overall grand mean.
-α_i: Effect of the ith level of the categorical independent variable (group effect). Difference between the ith group's mean and a reference group's mean.
-β: The common slope of the relationship between the covariate (X) and the DV. This assumes the relationship is the same across all groups (no interaction).
-X_ij: Covariate value for the jth individual in the ith group.
-ε_ij: Random error, assumed to be normally distributed with mean 0 and constant variance.
+
+
+
 
 
 

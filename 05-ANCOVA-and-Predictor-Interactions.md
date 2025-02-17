@@ -5,9 +5,10 @@ The differences across groups depend on the values of the continuous covariate, 
 ## ANCOVA ##
 ANCOVA (Analysis of Covariance) blends ANOVA and regression. It's used to compare means of a dependent variable (DV) across different groups (categorical independent variable/factor) while statistically controlling for the influence of one or more continuous variables (covariates). This control helps to reduce error variance and increase the power of the test for group differences.
 
-1. Standard ANCOVA (No Interaction)
+### ANCOVA (No Interaction)###
 
-Model:
+**Model:**
+
 
 
 Y_ij = μ + α_i + βX_ij + ε_ij

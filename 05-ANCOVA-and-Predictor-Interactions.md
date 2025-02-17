@@ -21,9 +21,9 @@ $$
 \end{alignat*}
 $$
 
-** Interaction **
+**Interaction**
 
-If the differences across groups depend on the values of the continuous covariate, it is call **Interaction.  Example: Regular exercise (regular exercise or Not) improves productivity, but the effect is stronger for well-rested individuals (hours slept).
+If the differences across groups depend on the values of the continuous covariate, it is call **Interaction**.  Example: Regular exercise (doing regular exercise or not) improves productivity, but the effect is stronger for well-rested individuals (covariate of hours slept).
 
 The basic ANCOVA model assume there is no **interaction** between treatment group and the covariate.  The relationship between the covariate $x$ and the response variable $y$ is the same for both treatment groups (the base group and the non-base group). In other words, the lines representing the relationship between $x$ and $y$ for each group has the same slope $\beta_2$ therefore they are parallel.
 

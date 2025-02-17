@@ -9,6 +9,8 @@ ANCOVA (Analysis of Covariance) blends ANOVA and regression. It's used to compar
 
 **Model:**
 
+For illustration purpose , the mode below describe a ANCOVA model of a treatment group of 2 levels and 1 continuous covariate variable.  The model can be extend with more treatment group level and additional covariates. 
+
 $$
 \begin{alignat*}{4}
 &&y_i &= \beta_0 + \beta_1 z_{i1} + \beta_2 z_{i2} + \dots + \beta_j z_{ij} + \epsilon_i && \\

@@ -32,7 +32,7 @@ The basic ANCOVA model assume there is no **interaction** between treatment grou
 
 **Model:**
 
-To check if there is **Interaction** effect, we could add an interaction term ($z_i x_i$) to the ANCOVA model as follow:
+To check if there is **Interaction** effect, we could add an interaction term ($z_i x_i$) to the basic ANCOVA model as follow:
 
 $$
 \begin{alignat*}{4}

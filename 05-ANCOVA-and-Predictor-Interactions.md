@@ -19,7 +19,8 @@ $$
 &&    &\text{$x_{i}$ ist the continuous (covariates) variables that influence the response} && \\
 &&    &\text{$\epsilon_i$ is assumed to be randomness of observation and is normally distributed i.e. $\epsilon_i \sim N(0,\sigma^2)$}  && \\
 &&    &\text{$\beta_0$ is the mean response for the baseline group controlling (holding constant value) the covariate $x_i$}  && \\
-&&    &\text{$\beta_1$ is the adjusted difference in the mean response between the non-base group and the base group controlling (holding constant value) the covariate $x_i$} && \\
+&&    &\text{$\beta_1$ is the adjusted difference in the mean response between the non-base group and the base group controlling (holding } && \\
+&&    &\text{constant value) the covariate $x_i$} && \\
 &&    &\text{$\beta_2$ is the change in mean response for a one-unit increase in the covariate $x_i$, holding the treatment group constant} && \\
 \end{alignat*}
 $$
@@ -27,10 +28,21 @@ $$
 This model assume there is no **interaction** between treatment group and the covariate.  The relationship between the covariate $x$ and the response variable $y$ is the same for both treatment groups (the base group and the non-base group). In other words, the lines representing the relationship between $x$ and $y$ for each group has the same slope $\beta_2$ therefore they are parallel.
 
 
+###ANCOVA with Interaction###
+
+**Model:**
+
+To check if there is **Interaction** effect, we could modify the ANCOVA model as follow:
+
+$$
+\begin{alignat*}{4}
+&&y_i &= \beta_0 + \beta_1 z_{i} + \beta_2 x_{i} + \epsilon_i && \\
+&&\text{where}    &\text{} && \\
+\end{alignat*}
+$$
 
 
 
-**ANCOVA with Interaction**
 
 ANCOVA is a powerful statistical technique that combines elements of ANOVA (Analysis of Variance) and regression. It's used when you want to compare the means of a dependent variable (DV) across different groups (defined by a categorical independent variable, or factor) while controlling for the influence of one or more continuous variables (covariates).  The interaction term allows us to examine whether the relationship between the covariate and the DV *differs* across the groups.
 

@@ -1,6 +1,10 @@
-###ANOVA###
+### ANOV A###
+
 **ANOVA** help to answer the question of "Are there differences with respect to the mean of a continuous response variable across different groups or across different levels of a factor?"
 
+
+
+### ANOVA F-test ###
 
 It can be shown that the ratio of $SS_{treat}$, $SS_{resid}$ with their respective degrees of freedom, follows the F-distribution. 
 

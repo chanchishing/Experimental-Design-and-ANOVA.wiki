@@ -18,7 +18,7 @@ $$
 &&    &\text{$z_{i}$ is the indicator (dummy) variables for the non-base group similar to ANOVA} && \\
 &&    &\text{$x_{i}$ ist the continuous (covariates) variables that influence the response} && \\
 &&    &\text{$\epsilon_i$ is assumed to be randomness of observation and is normally distributed i.e. $\epsilon_i \sim N(0,\sigma^2)$}  && \\
-&&    &\text{$\beta_0$ is the mean response for the baseline group}  && \\
+&&    &\text{$\beta_0$ is the mean response for the baseline group controlling (holding constant value) the covariate $x_i$}  && \\
 &&    &\text{$\beta_1$ is the adjusted difference in the mean response between the non-base group and the base group controlling (holding constant value) the covariate $x_i$} && \\
 &&    &\text{$\beta_2$ is the change in mean response for a one-unit increase in the covariate $x_i$, holding the treatment group constant} && \\
 \end{alignat*}

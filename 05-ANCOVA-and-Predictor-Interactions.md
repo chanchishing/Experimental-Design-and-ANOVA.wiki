@@ -11,7 +11,7 @@ ANCOVA (Analysis of Covariance) blends ANOVA and regression. It's used to compar
 
 $$
 \begin{alignat*}{4}
-&&y_i &= \beta_0 + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_j x_{ij} + \epsilon_i && \\
+&&y_i &= \beta_0 + \beta_1 z_{i1} + \beta_2 z_{i2} + \dots + \beta_j x_{ij} + \epsilon_i && \\
 \end{alignat*}
 $$
 

@@ -26,3 +26,4 @@ $$
 \end{alignat*}
 $$ 
 
+In Planned Comparison, we usually pre-defined the targeted pairs of group to compare before the test and usually the no. of pairs is much smaller than all combinations of groups.  The effect of familywise error rate is less prominent.

@@ -5,10 +5,8 @@ Planned comparisons (also called **a priori contrasts**) are specific hypotheses
 To ensure valid planned comparisons, the following criteria should be met:
 
 ### **1. The Comparisons Must Be Defined Before Data Collection**
-- Planned comparisons should be based on theoretical or empirical justification.
-- They **should not** be decided after looking at the data to avoid data-driven bias.
+- $\alpha, H_0, H_1$ of the test **should** be decided **before** looking at the data to avoid data-driven bias.
 
----
 
 ### **2. Contrast Coefficients Must Sum to Zero**
 - Each planned comparison is expressed as a **contrast**, a linear combination of group means weighted by contrast coefficients.

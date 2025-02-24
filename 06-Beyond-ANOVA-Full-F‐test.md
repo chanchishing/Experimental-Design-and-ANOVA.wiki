@@ -14,14 +14,15 @@ After seeing a significant F-test from an ANOVA and then want to determine which
 
 Post-hoc tests are designed specifically to follow up on a significant ANOVA and pinpoint those differences while controlling for the increased risk of Type I error (false positives) that arises from making multiple comparisons.  There is an increased risk of Type I error in Post-hoc comparison is due to after the data have been seen, researchers are more likely to focus on or single out certain relationships that they see in the data that are not really true relationships from the population. So another way of saying this is that looking at trends in the data artificially increases the rate of Type I  errors.  Doing Post-hoc tests without account for the increased Type I error is a kind of **Data Dredging**.
 
-If we conduct test on to tell if which group is different from other in ANOVA, we need to consider ***Familywise error rate*** as we are compare means across all pairs $\mu_j-\mu_k = 0$ for all $j ne k$ treatment group pairs:
+If we conduct test on to tell if which group is different from other in ANOVA, we need to consider ***Familywise error rate*** as we are compare means across all pairs $\mu_j-\mu_k = 0$ for all $j \ne k$ treatment group pairs:
 
 $$
 \begin{alignat*}{4}
-&& P(At leas one type I error) &= 1 - P(no type I errors) && \\
+&& P(\text{At least one type I error}) &= 1 - P(\text{no type I errors}) && \\
 &&                             &= 1 - (1-0.05)^{6} &&\\
-&&                             &\approx 0.46 &&\\
-&& &\text{suppose we have $\alpha=0.05$ and $4$ groups then we have ${4\choose2}=6$ pair of  groups}
+&&                             &\approx 0.26 &&\\
+&& &\text{suppose we have $\alpha=0.05$ and $4$ groups then we have ${4\choose2}=6$ pair of  groups} && \\
+&& &\text{There is more than $0.25$ chance we have a least one type I error} && \\
 \end{alignat*}
 $$ 
 

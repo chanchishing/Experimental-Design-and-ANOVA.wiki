@@ -37,4 +37,10 @@ $$
 - $J$ = number of groups in the ANOVA.
 - If there is  $J$ groups, we can make at most $J-1$ **independent** (orthogonal) planned comparisons.
 
+##Example##
+
+Suppose we have perform an ANOVA on response $y$ on a treatment group with three levels.  And we want to test if the mean of level 1 is the average of the other 2 levels or not.  Our null and alternate hypothesis will be:
+
+
+  
 

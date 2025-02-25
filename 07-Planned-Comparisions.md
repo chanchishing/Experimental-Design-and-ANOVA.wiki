@@ -18,7 +18,7 @@ To ensure valid planned comparisons, the following criteria should be met:
 
 $$
 \begin{alignat*}{4}
-&& L &= c_1 M_1 + c_2 M_2 + ... + c_k M_k && \\
+&& \gamma &= c_1 M_1 + c_2 M_2 + ... + c_k M_k && \\
 &&    &\text{~} && \\
 &&    &\text{where} && \\
 &&    &\text{$M_i$ represents the mean of group $i$,} && \\
@@ -37,10 +37,16 @@ $$
 - $J$ = number of groups in the ANOVA.
 - If there is  $J$ groups, we can make at most $J-1$ **independent** (orthogonal) planned comparisons.
 
-##Example##
+### Example ###
 
-Suppose we have perform an ANOVA on response $y$ on a treatment group with three levels.  And we want to test if the mean of level 1 is the average of the other 2 levels or not.  Our null and alternate hypothesis will be:
+Suppose we have perform an ANOVA on response $y$ on a treatment group with three levels.  And we want to test if the mean of level 2 ($\mu_2$) is greater than the average of the other 2 levels ( $\dfrac {1} {2} (\mu_2 + \mu_3)$ ) or not.  Our null and alternate hypothesis will be:
 
+$$
+\begin{alignat*}{4}
+&& H_0 &: \mu_2 = \frac {1} {2} (\mu_1 + \mu_3)&& vs \\
+&& H_1 &: \mu_2 \gt \frac {1} {2} (\mu_1 + \mu_3)&& \\
+\end{alignat*}
+$$
 
   
 

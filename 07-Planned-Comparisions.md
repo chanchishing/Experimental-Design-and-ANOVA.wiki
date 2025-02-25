@@ -10,6 +10,17 @@ To ensure valid planned comparisons, the following criteria should be met:
 
 ### **2. Contrast Coefficients Must Sum to Zero**
 - Each planned comparison is expressed as a **contrast**, a linear combination of group means weighted by contrast coefficients.
+
+- A **contrast** is a linear combination of group means that allows us to test specific hypotheses. It takes the form:
+
+$$
+L = c_1 M_1 + c_2 M_2 + ... + c_k M_k
+$$
+
+where:
+- $M_i$ represents the mean of group $i$,
+- $c_i$ are the contrast coefficients.
+
 - The sum of the contrast coefficients must be **zero** to ensure a proper comparison of means.
 
   **Example (Comparing group A vs. B and C equally):**  

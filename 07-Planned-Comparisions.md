@@ -14,12 +14,14 @@ To ensure valid planned comparisons, the following criteria should be met:
 - A **contrast** is a linear combination of group means that allows us to test specific hypotheses. It takes the form:
 
 $$
-L = c_1 M_1 + c_2 M_2 + ... + c_k M_k
+\begin{alignat*}{4}
+&& L &= c_1 M_1 + c_2 M_2 + ... + c_k M_k && \\
+&&    &\text{~} && \\
+&&    &\text{where} && \\
+&&    &\text{$M_i$ represents the mean of group $i$,} && \\
+&&    &\text{ $c_i$ are the contrast coefficients.} && \\
+\end{alignat*}
 $$
-
-where:
-- $M_i$ represents the mean of group $i$,
-- $c_i$ are the contrast coefficients.
 
 - The sum of the contrast coefficients must be **zero** to ensure a proper comparison of means.
 

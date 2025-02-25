@@ -39,7 +39,9 @@ $$
 
 ### Example ###
 
-Suppose we have perform an ANOVA on response $y$ on a treatment group with three levels.  And we want to test if the mean of level 2 ($\mu_2$) is greater than the average of the other 2 levels ( $\dfrac {1} {2} (\mu_2 + \mu_3)$ ) or not.  Our null and alternate hypothesis will be:
+Suppose we want to test the mean of a response $y$ on a treatment group with three levels that the mean of level 2 ($\mu_2$) is greater than the average of the other 2 levels ( $\dfrac {1} {2} (\mu_2 + \mu_3)$ ) or not with significant level $\alpha$.
+
+Our null and alternate hypothesis is:
 
 $$
 \begin{alignat*}{4}
@@ -48,5 +50,20 @@ $$
 \end{alignat*}
 $$
 
-  
+The contrast of the test will be
 
+$$
+\begin{alignat*}{4}
+&& \gamma &= (-\frac{1} {2})\mu_1 + (+1)\mu_2 + (-\frac{1} {2})\mu_3 &&  \\
+\end{alignat*}
+$$
+
+The criteria for doing Planned Comparisons are met.
+
+- We specified $H_0,H_1,\alpha$ before collecting data to do the test.
+
+- The sum of contrast coefficient is $(-\frac{1} {2}) + (+1) + (-\frac{1} {2}) =0$
+  
+- Since this example only test on a 1 hypothesis, we do not need to check the contrast coefficient orthogonality; 
+
+- $J$ is 3, therefore $J-1=2$, which is bigger than 1 (the number of hypothesis test). 

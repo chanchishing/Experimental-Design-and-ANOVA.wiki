@@ -23,15 +23,7 @@ $$
 \end{alignat*}
 $$
 
-- The sum of the contrast coefficients must be **zero** to ensure a proper comparison of means.
-
-  **Example (Comparing group A vs. B and C equally):**  
-  \[
-  C = (1, -0.5, -0.5)
-  \]
-  - This ensures that the contrast represents a difference rather than a shift in overall mean.
-
----
+- The sum of the contrast coefficients must be **zero** to ensure a proper comparison of means, this ensure that we are testing **differences between means rather than changing the overall mean**.  If the coefficients didn’t sum to zero, we'd be **changing the overall mean** instead of comparing differences between means. 
 
 ### **3. The Comparisons Should Be Independent (Orthogonal)**
 - A set of planned comparisons is **orthogonal** if each contrast tests a unique aspect of the data and does not overlap with others.

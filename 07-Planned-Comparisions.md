@@ -2,6 +2,9 @@
 
 Planned comparisons (also called **a priori contrasts**) are specific hypotheses about group means that are determined **before** conducting an ANOVA. 
 
+Unlike post-hoc tests (which require adjustments like Bonferroni or Tukey), planned comparisons do not require correction for multiple comparisons as long as they are limited in number and pre-specified.
+
+
 To ensure valid planned comparisons, the following criteria should be met:
 
 ### **1. The Comparisons Must Be Defined Before Data Collection**
@@ -27,61 +30,12 @@ $$
 
 ### **3. The Comparisons Should Be Independent (Orthogonal)**
 - A set of planned comparisons is **orthogonal** if each contrast tests a unique aspect of the data and does not overlap with others.
-- Orthogonality is determined by checking that the sum of the **products** of the contrast coefficients for two different comparisons equals **zero**:
-
-  \[
-  \sum (C_1 \times C_2) = 0
-  \]
-
-  **Example of Two Orthogonal Contrasts for Three Groups (A, B, C):**
-  - **Contrast 1 (A vs. B and C equally):** \( C_1 = (1, -0.5, -0.5) \)
-  - **Contrast 2 (B vs. C):** \( C_2 = (0, 1, -1) \)
-  
-  Checking orthogonality:
-  \[
-  (1 \times 0) + (-0.5 \times 1) + (-0.5 \times -1) = 0
-  \]
-  Since the sum is **0**, the contrasts are orthogonal.
-
+- Orthogonality is determined by checking that the sum of the products (dot product) of the contrast coefficients for two different comparisons equals zero.
 - If contrasts are **not** orthogonal, they are **dependent**, meaning they test overlapping information.
 
----
-
-### **4. The Number of Comparisons Should Not Exceed \( k - 1 \)**
-- **\( k \) = number of groups** in the ANOVA.
-- If you have \( k \) groups, you can make at most \( k - 1 \) **independent** (orthogonal) planned comparisons.
-- If more than \( k - 1 \) comparisons are made, some will be redundant or dependent.
-
----
-
-### **5. Use of Correct Statistical Test (t-test or F-test)**
-- Each planned comparison can be tested using a **t-test** or an **F-test** (for multiple contrasts).
-- The **error term** (Mean Square Error, MSE) comes from the overall ANOVA.
-
----
-
-### **6. No Need for Multiple Comparison Correction (If Limited and Pre-Planned)**
-- Unlike post-hoc tests (which require adjustments like Bonferroni or Tukey), planned comparisons **do not require** correction for multiple comparisons as long as they are limited in number and pre-specified.
-- However, if multiple non-orthogonal comparisons are conducted, a correction may be necessary.
-
----
-
-### **7. Interpretability & Theoretical Justification**
-- The contrasts should be meaningful and interpretable within the context of the research question.
-- Arbitrary or data-driven contrasts should be avoided to ensure valid conclusions.
-
----
-
-### **Summary Table: Key Criteria for Planned Comparisons**
-| **Criterion** | **Description** |
-|--------------|---------------|
-| **Pre-specified** | Must be determined before data collection based on theory. |
-| **Sum to Zero** | Contrast coefficients must add up to 0. |
-| **Independence (Orthogonality)** | Comparisons should not overlap (sum of products = 0). |
-| **Limited in Number** | At most \( k - 1 \) independent contrasts. |
-| **Uses Correct Statistical Test** | Uses t-test or F-test for contrasts. |
-| **No Multiple Comparison Correction Needed** | If limited and pre-planned, no correction is needed. |
-| **Meaningful Hypotheses** | Comparisons should be theoretically and practically justified. |
+### **4. The Number of Comparisons Should Not Exceed $J - 1$**
+- $J$ = number of groups in the ANOVA.
+- If there is  $J$ groups, we can make at most $J-1$ **independent** (orthogonal) planned comparisons.
 
 ---
 

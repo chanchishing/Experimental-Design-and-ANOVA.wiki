@@ -37,19 +37,4 @@ $$
 - $J$ = number of groups in the ANOVA.
 - If there is  $J$ groups, we can make at most $J-1$ **independent** (orthogonal) planned comparisons.
 
----
 
-### **Example: Planned Comparisons in a 3-Group Case (A, B, C)**
-- Suppose we have three treatment groups and want to test:
-  1. **Does A differ from the average of B & C?** → \( C_1 = (1, -0.5, -0.5) \)
-  2. **Does B differ from C?** → \( C_2 = (0, 1, -1) \)
-
-  These two contrasts are:
-  - **Valid** (sum to zero).
-  - **Orthogonal** (independent).
-  - **Meaningful** (theoretical justification).
-
----
-
-### **Conclusion**
-Planned comparisons are a powerful way to test specific hypotheses within an ANOVA framework. By ensuring they meet the criteria above—pre-specification, sum-to-zero contrasts, independence, and correct statistical testing—you can draw valid and interpretable conclusions from your data.

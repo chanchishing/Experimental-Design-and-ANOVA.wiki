@@ -78,4 +78,13 @@ $$
 
 Under the assumption our data are Normally Distributed, therefore $\underline{y}$ are also normally distributed.  As a result the distribution of the estimatior, $\widehat{\gamma}$, is sum of Normal distribution which is also Normal and we need to find the mean and variance of $\widehat{\gamma} \sim N(?,?)$.
 
-By using the properties of [Normal Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Linear-Combinations-of-Normal-Random-Variables-are-Normal)
+By using the properties of [Linear Combinations of Normal Random Variables are Normal](https://github.com/chanchishing/Statistics-Class/wiki/Linear-Combinations-of-Normal-Random-Variables-are-Normal), we have
+
+$$
+\begin{alignat*}{4}
+&& \mu_{\widehat{\gamma}} &= E[-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
+&&                        &= -\frac{1} {2}E[\underline{y_1}] + E[\underline{y_2}] -\frac{1} {2}E[\underline{y_3}] &&  \\
+&&                        &= (-\frac{1} {2}) \mu_1 + (1)\mu_2 + (- \frac{1} {2}) \mu_3 &&  \\
+&&                        &= \gamma &&  \\
+\end{alignat*}
+$$

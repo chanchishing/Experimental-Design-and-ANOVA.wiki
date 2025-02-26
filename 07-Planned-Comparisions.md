@@ -88,3 +88,9 @@ $$
 &&                        &= \gamma &&  \\
 \end{alignat*}
 $$
+
+$$
+\begin{alignat*}{4}
+&& \sigma^2_{\widehat{\gamma}} &= var[(-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
+\end{alignat*}
+$$

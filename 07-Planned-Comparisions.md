@@ -93,7 +93,7 @@ $$
 \begin{alignat*}{4}
 && \sigma^2_{\widehat{\gamma}} &= Var[(-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
 &&  &= (\frac{1} {4})Var[\underline{y_1}] + (1)Var[\underline{y_2}] + (\frac{1} {4})Var[\underline{y_3}] && \because~Var[aX]=a^2Var[X] \\
-&&  &= (\frac{1} {4})\frac{\sigma^2}{n_1} + \frac{\sigma^2}{n_2} + (\frac{1} {4})\frac{\sigma^2}{n_3} &&  \\
+&&  &= (\frac{1} {4})\frac{\sigma^2}{n_1} + \frac{\sigma^2}{n_2} + (\frac{1} {4})\frac{\sigma^2}{n_3} &&  \because ~Var[\underline{y_1}]=\frac{\sigma^2}{n_1} \text{ and etc.}\\
 &&  &= \sigma^2(\frac{1} {4n_1} + \frac{1}{n_2} + \frac{1} {4n_2}) &&  \\
 \end{alignat*}
 $$

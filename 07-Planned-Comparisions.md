@@ -98,9 +98,19 @@ $$
 \end{alignat*}
 $$
 
+We do not know $\sigma^2$ but we can estimate it using RSS.
+
+$$
+\begin{alignat*}{4}
+&& \widehat{\sigma^2_{\widehat{\gamma}}} &= \widehat{\sigma^2}(\frac{1} {4n_1} + \frac{1}{n_2} + \frac{1} {4n_2}) && \text{where $\widehat{\sigma^2}=\frac{RSS}{n-J}$} \\
+\end{alignat*}
+$$
+
+
+
 ---
 
-Sidebar on why $Var[\underline{y_j}]=\frac{\sigma^2}{n_j}$, 
+Sidebar on $Var[\underline{y_j}]=\frac{\sigma^2}{n_j}$, 
 
 The sample mean $\underline{y_j}$ is:  
 

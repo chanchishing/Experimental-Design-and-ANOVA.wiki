@@ -93,7 +93,33 @@ $$
 \begin{alignat*}{4}
 && \sigma^2_{\widehat{\gamma}} &= Var[(-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
 &&  &= (\frac{1} {4})Var[\underline{y_1}] + (1)Var[\underline{y_2}] + (\frac{1} {4})Var[\underline{y_3}] && \because~Var[aX]=a^2Var[X] \\
-&&  &= (\frac{1} {4})\frac{\sigma^2}{n_1} + \frac{\sigma^2}{n_2} + (\frac{1} {4})\frac{\sigma^2}{n_3} &&  \because ~Var[\underline{y_j}]=\frac{\sigma^2}{n_j} \\
+&&  &= (\frac{1} {4})\frac{\sigma^2}{n_1} + \frac{\sigma^2}{n_2} + (\frac{1} {4})\frac{\sigma^2}{n_3} &&  \because ~Var[\underline{y_j}]=\frac{\sigma^2}{n_j} \text{see side bar}\\
 &&  &= \sigma^2(\frac{1} {4n_1} + \frac{1}{n_2} + \frac{1} {4n_2}) &&  \\
 \end{alignat*}
 $$
+
+---
+
+Sidebar on why $Var[\underline{y_j}]=\frac{\sigma^2}{n_j}$, 
+
+The sample mean $\underline{y_j}$ is:  
+
+$$
+\begin{alignat*}{4}
+&& \underline{y_j} &= \frac{1}{n_j} \sum_{i=1}^{n_j} y_j  &&\\
+\end{alignat*}
+$$
+
+To find the variance of $\underline{y_j}$:
+
+$$
+\begin{alignat*}{4}
+&& Var[\underline{y_j}] &= Var[\frac{1}{n_j} \sum_{i=1}^{n_j} y_j]  &&\\
+&&  &= \frac{1}{n_j^2} \sum_{i=1}^{n_j} Var[y_j]  &&\\
+&&  &= \frac{1}{n_j^2} \sum_{i=1}^{n_j} \sigma^2  &&\text{ANOVA assume constant variance of $\sigma^2$}\\
+&&  &= \frac{1}{n_j^2} \cdot n_j \cdot \sigma^2  &&\\
+&&  &= \frac{\sigma^2}{n_j} &&\\
+\end{alignat*}
+$$
+
+---

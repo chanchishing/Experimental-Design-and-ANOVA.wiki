@@ -75,3 +75,5 @@ $$
 && \widehat{\gamma} &= (-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3} &&  \\
 \end{alignat*}
 $$
+
+Under the assumption our data are Normally Distributed, therefore $\underline{y}$ are also normally distributed.  As a result the distribution of the estimatior, $\widehat{\gamma}$, is sum of Normal distribution which is also Normal and we need to find the mean and variance of $\widehat{\gamma} \sim N(?,?)$.

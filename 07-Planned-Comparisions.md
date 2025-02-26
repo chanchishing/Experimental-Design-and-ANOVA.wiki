@@ -62,8 +62,16 @@ The criteria for doing Planned Comparisons are met.
 
 - We specified $H_0,H_1,\alpha$ before collecting data to do the test.
 
-- The sum of contrast coefficient is $(-\frac{1} {2}) + (+1) + (-\frac{1} {2}) =0$
+- The sum of contrast coefficient is $(- \frac{1} {2}) + (+1) + (- \frac{1} {2}) =0$
   
 - Since this example only test on a 1 hypothesis, we do not need to check the contrast coefficient orthogonality; 
 
 - $J$ is 3, therefore $J-1=2$, which is bigger than 1 (the number of hypothesis test). 
+
+Since we do no know the population $\mu$ of different levels, we have to estimate $\gamma$ by using level sample means $\underline{y}$ from the ANOVA data
+
+$$
+\begin{alignat*}{4}
+&& \widehat{\gamma} &= (-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3} &&  \\
+\end{alignat*}
+$$

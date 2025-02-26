@@ -82,9 +82,9 @@ By using the properties of [Linear Combinations of Normal Random Variables are N
 
 $$
 \begin{alignat*}{4}
-&& \mu_{\widehat{\gamma}} &= E[-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
+&& \mu_{\widehat{\gamma}} &= E[(-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
 &&                        &= -\frac{1} {2}E[\underline{y_1}] + E[\underline{y_2}] -\frac{1} {2}E[\underline{y_3}] &&  \\
-&&                        &= (-\frac{1} {2}) \mu_1 + (1)\mu_2 + (- \frac{1} {2}) \mu_3 &&  \\
+&&                        &= (-\frac{1} {2}) \mu_1 + (1)\mu_2 + (- \frac{1} {2}) \mu_3 &&   \because ~E[\underline{y_1}]=\mu_1 \text{ and etc.} \\
 &&                        &= \gamma &&  \\
 \end{alignat*}
 $$

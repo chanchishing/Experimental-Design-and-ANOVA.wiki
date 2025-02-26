@@ -91,6 +91,7 @@ $$
 
 $$
 \begin{alignat*}{4}
-&& \sigma^2_{\widehat{\gamma}} &= var[(-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
+&& \sigma^2_{\widehat{\gamma}} &= Var[(-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
+&&  &= (\frac{1} {4})Var[\underline{y_1}] + (1)Var[\underline{y_2}] + (\frac{1} {4})Var[\underline{y_3}] &&  \\
 \end{alignat*}
 $$

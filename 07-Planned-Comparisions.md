@@ -138,8 +138,10 @@ The ```glht()``` function (General Linear Hypotheses Test) in R package ```multi
 ```
 library(multcomp) #load the multicomp package to use glht()
 
-lmod = lm(y ~ myLevel, data = myDataFrame)
-plnComparision = glht(lmod, linfct = mcp(myLevel = c(-0.5, 1, -0.5))) #glht = generalized linear hypothesis test
+#Suppose y and myTreatment are in myDataFrame; y is the response and myTreatment has 3 levels
+
+lmod = lm(y ~ myTreatment, data = myDataFrame)                             
+plnComparision = glht(lmod, linfct = mcp(myTreatment = c(-0.5, 1, -0.5))) #glht = generalized linear hypothesis test
 summary(plnComparision)
 ```
 

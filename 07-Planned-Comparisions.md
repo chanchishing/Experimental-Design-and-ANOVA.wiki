@@ -76,16 +76,16 @@ $$
 \end{alignat*}
 $$
 
-Under the assumption our data are Normally Distributed, therefore $\underline{y}$ are also normally distributed.  As a result the distribution of the estimatior, $\widehat{\gamma}$, is sum of Normal distribution which is also Normal and we need to find the mean and variance of $\widehat{\gamma} \sim N(?,?)$.
+Under the assumption our data are Normally Distributed, therefore $\underline{y}$ are also normally distributed.  As a result the distribution of the estimatior, $\widehat{\gamma}$, is sum of Normal distribution which is also Normal and we need to find the mean and variance of $\widehat{\gamma} \sim N(\mu_\gamma,\sigma^2_\gamma)$, What is $\mu_\gamma$  and $\sigma^2_\gamma$ ?
 
 By using the properties of [Linear Combinations of Normal Random Variables are Normal](https://github.com/chanchishing/Statistics-Class/wiki/Linear-Combinations-of-Normal-Random-Variables-are-Normal), we have
 
 $$
 \begin{alignat*}{4}
-&& \mu_{\widehat{\gamma}} &= E[(-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
-&&                        &= -\frac{1} {2}E[\underline{y_1}] + E[\underline{y_2}] -\frac{1} {2}E[\underline{y_3}] &&  \\
-&&                        &= (-\frac{1} {2}) \mu_1 + (1)\mu_2 + (- \frac{1} {2}) \mu_3 &&   \because ~E[\underline{y_j}]=\mu_j \\
-&&                        &= \gamma &&  \\
+&& \mu_\gamma &= E[(-\frac{1} {2})\underline{y_1} + (+1)\underline{y_2} + (-\frac{1} {2})\underline{y_3}] &&  \\
+&&            &= -\frac{1} {2}E[\underline{y_1}] + E[\underline{y_2}] -\frac{1} {2}E[\underline{y_3}] &&  \\
+&&            &= (-\frac{1} {2}) \mu_1 + (1)\mu_2 + (- \frac{1} {2}) \mu_3 &&   \because ~E[\underline{y_j}]=\mu_j \\
+&&            &= \gamma &&  \\
 \end{alignat*}
 $$
 
@@ -102,9 +102,18 @@ We do not know $\sigma^2$ but we can estimate it using [RSS](https://github.com/
 
 $$
 \begin{alignat*}{4}
-&& \widehat{\sigma^2_{\widehat{\gamma}}} &= \widehat{\sigma^2}(\frac{1} {4n_1} + \frac{1}{n_2} + \frac{1} {4n_2}) && \text{where $\widehat{\sigma^2}=\frac{RSS}{n-J}$} \\
+&& \widehat{\sigma^2_\gamma} &= \widehat{\sigma^2}(\frac{1} {4n_1} + \frac{1}{n_2} + \frac{1} {4n_2}) && \text{where $\widehat{\sigma^2}=\frac{RSS}{n-J}$} \\
 \end{alignat*}
 $$
+
+The distribution of $\widehat{\gamma}$:
+
+$$
+\begin{alignat*}{4}
+&& \widehat{\gamma} & \sim N(\mu_\gamma=\gamma,\sigma^2_{\widehat{\gamma}}) && \\
+\end{alignat*}
+$$
+
 
 
 

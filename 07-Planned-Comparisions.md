@@ -114,15 +114,22 @@ $$
 \end{alignat*}
 $$
 
-The distribution of $\widehat{\gamma}$:
+Since we estimate the variance of $\widehat{\gamma}$ using $\widehat{\sigma^2_\widehat{\gamma}}$, the Normal distribution of $\widehat{\gamma}$ became a t-distribution with variance $\widehat{\sigma^2_\widehat{\gamma}}$  of degress of freedom $n-J$:
 
 $$
 \begin{alignat*}{4}
-&& \widehat{\gamma} & \sim N(\mu_\gamma=\gamma,\sigma^2_{\widehat{\gamma}}) && \\
+&& \widehat{\gamma} & \sim t_{n-J}(\gamma,\widehat{\sigma^2_\widehat{\gamma}}) && \\
 \end{alignat*}
 $$
 
+We can use the t-distribution to test our Hypothesis of at the beginning of this example
 
+$$
+\begin{alignat*}{4}
+&& H_0 &: \mu_2 = \frac {1} {2} (\mu_1 + \mu_3)&& vs \\
+&& H_1 &: \mu_2 \gt \frac {1} {2} (\mu_1 + \mu_3)&& \\
+\end{alignat*}
+$$
 
 
 ---

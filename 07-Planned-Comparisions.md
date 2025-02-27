@@ -2,7 +2,7 @@
 
 Planned comparisons (also called **a priori contrasts**) are specific hypotheses about group means that are determined **before** conducting an ANOVA. 
 
-Unlike post-hoc tests (which require adjustments like Bonferroni or Tukey), planned comparisons do not require correction for multiple comparisons as long as they are limited in number and pre-specified.
+Unlike post-hoc tests (which require Type I error adjustments like Bonferroni or Tukey), planned comparisons do not require correction for multiple comparisons as long as they are limited in number and pre-specified.
 
 
 To ensure valid planned comparisons, the following criteria should be met:

@@ -110,7 +110,7 @@ We do not know $\sigma^2$ so we also don't know $\sigma^2_{\widehat{\gamma}}$ bu
 
 $$
 \begin{alignat*}{4}
-&& \widehat{\sigma^2_\gamma} &= \widehat{\sigma^2}(\frac{1} {4n_1} + \frac{1}{n_2} + \frac{1} {4n_2}) && \text{where $\widehat{\sigma^2}=\frac{RSS}{n-J}$} \\
+&& \widehat{\sigma^2_\widehat{\gamma}} &= \widehat{\sigma^2}(\frac{1} {4n_1} + \frac{1}{n_2} + \frac{1} {4n_2}) && \text{where $\widehat{\sigma^2}=\frac{RSS}{n-J}$} \\
 \end{alignat*}
 $$
 

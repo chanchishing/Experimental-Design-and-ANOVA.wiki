@@ -122,7 +122,7 @@ $$
 \end{alignat*}
 $$
 
-We can use the t-distribution to test our Hypothesis of at the beginning of this example
+We can use this derived t-distribution to test the Hypothesis of at the beginning of this example
 
 $$
 \begin{alignat*}{4}

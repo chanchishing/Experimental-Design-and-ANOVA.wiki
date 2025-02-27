@@ -131,6 +131,17 @@ $$
 \end{alignat*}
 $$
 
+### Doing Planned Comparisons in R ###
+
+The ```glht()``` function (General Linear Hypotheses Test) in R package ```multicomp``` provides a convenient way to do Planned Comparisons using the linear model return from the ```lm()``` method.  We can put the the contrast coefficient into a vector and pass it to the ```linfct()``` parameter of ```glht()``` to do Planned Comparisons 
+
+```
+library(multcomp) #load the multicomp package to use glht()
+
+lmod = lm(y ~ myLevel, data = myDataFrame)
+contrast = glht(lmod, linfct = mcp(myLevel = c(-0.5, 1, -0.5))) #glht = generalized linear hypothesis test
+summary(contrast)
+```
 
 ---
 

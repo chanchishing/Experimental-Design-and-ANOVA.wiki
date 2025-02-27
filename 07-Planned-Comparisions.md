@@ -98,15 +98,15 @@ $$
 \end{alignat*}
 $$
 
-The distribution of $\widehat{\gamma} \sim N(\mu_\gamma,\sigma^2_\gamma)$ became:
+The distribution of $\widehat{\gamma} \sim N(\mu_\widehat{\gamma},\sigma^2_\widehat{\gamma})$ became:
 
 $$
 \begin{alignat*}{4}
-&& \widehat{\gamma} & \sim N(\mu_widehat{\gamma}=\gamma,\sigma^2_{\widehat{\gamma}}) && \\
+&& \widehat{\gamma} & \sim N(\mu_\widehat{\gamma}=\gamma,\sigma^2_{\widehat{\gamma}}) && \\
 \end{alignat*}
 $$
 
-We do not know $\sigma^2$ but we can estimate it using [RSS](https://github.com/chanchishing/Linear-Regression/wiki/02-Coefficient-of-Determination-and-Sum-of-Squares#rss-residual-sum-of-squares).
+We do not know $\sigma^2$ so we also don't know $\sigma^2_{\widehat{\gamma}}$ but we can estimate it using [RSS](https://github.com/chanchishing/Linear-Regression/wiki/02-Coefficient-of-Determination-and-Sum-of-Squares#rss-residual-sum-of-squares).
 
 $$
 \begin{alignat*}{4}

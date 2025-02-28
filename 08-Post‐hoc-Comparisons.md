@@ -89,4 +89,10 @@ After getting the adjusted significant level, we can use the adjust significant 
 The Bonferroni Correction sometimes are conservative (especially when $m$ is large), conservative here means that it produces an $\alpha_{fw}$ that is too small.  We need to note if we make Type I error small, there is increase chance of making Type II errors.
 
 
+```
+pairwise.t.test(...,p.adjust.method="bonferroni",...)
+```
 
+```
+p.adjust()
+```

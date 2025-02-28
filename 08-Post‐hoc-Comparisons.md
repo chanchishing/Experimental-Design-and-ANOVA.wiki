@@ -1,0 +1,3 @@
+### Post‐hoc Comparisons ###
+
+Post-hoc tests are designed specifically to follow up on a significant ANOVA and pinpoint those differences while controlling for the increased risk of Type I error (false positives) that arises from making multiple comparisons.  There is an increased risk of Type I error in Post-hoc comparison is due to after the data have been seen, researchers are more likely to focus on or single out certain relationships that they see in the data that are not really true relationships from the population. So another way of saying this is that looking at trends in the data artificially increases the rate of Type I  errors.

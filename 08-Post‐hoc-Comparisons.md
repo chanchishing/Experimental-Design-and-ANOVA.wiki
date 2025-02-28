@@ -16,7 +16,7 @@ Tukey's Test compares the difference between each pair of group means to a criti
 
 
 The test calculates:
-1. **The difference between each pair of group means** (\( \bar{X}_i - \bar{X}_j \)).
+1. The difference between each pair of group means $\bar{Y}_j - \bar{Y}_k$, where ${Y}_j \gt {Y}_j$
 2. **The standard error of the difference**, which depends on the mean square error (MSE) from the ANOVA and the sample sizes of the groups.
 3. **The test statistic**, which is compared to a critical value from the studentized range distribution (denoted as \( q \)).
 

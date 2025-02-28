@@ -67,4 +67,19 @@ print(tukey_result)
 plot(tukey_result, las = 1)
 ```  
 
+## Bonferroni Correction ##
 
+The Bonferroni Correction adjust the significant level $\alpha$ based on the desired familywise error rate and the number of pairwise comparisons to make using the below formula. 
+
+$$
+\begin{alignat*}{4}
+&& \alpha_{Bonferroni} &= \dfrac{\alpha_{fw}} {m} && \\
+&&    &\text{~} && \\
+&&    &\text{where $\alpha_{fw}$ is the desired familywise error rate} && \\
+&&    &\text{$m$ is the number pairwise comparison to make} && \\
+\end{alignat*}
+$$
+
+After getting the adjusted significant level, we can use the adjust significant level to test whether the group means are equal.
+
+The Bonferroni Correction sometimes are conservative (especially when $m$ is large), conservative here means that it produces an $\aplha_fw$ that is too small.  We need to note if we make Type I error small, there is increase chance of making Type II errors.

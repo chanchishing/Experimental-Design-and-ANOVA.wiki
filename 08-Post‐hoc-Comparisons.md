@@ -33,5 +33,5 @@ $$
 
 If the test statistics gives a RSD p-value smaller than the significant level, we have evidence that the j-k pair is not equal.  Since the Tukey Method already take into account for the inflated Type I error, we can compare all pair combinations of treatment group without working family-wise error rate. 
 
-In ```R```, we can make use of the ```ptukey()``` to lookup the CDF of RSD to do the Tukey Test.
+In ```R```, we can make use of the ```ptukey()``` method to lookup the CDF of RSD to do the Tukey Test.
 

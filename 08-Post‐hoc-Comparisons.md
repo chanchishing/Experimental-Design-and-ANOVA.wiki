@@ -2,6 +2,10 @@
 
 Post-hoc tests are designed specifically to follow up on a significant ANOVA and pinpoint those differences while controlling for the increased risk of Type I error (false positives) that arises from making multiple comparisons.  There is an increased risk of Type I error in Post-hoc comparison is due to after the data have been seen, researchers are more likely to focus on or single out certain relationships that they see in the data that are not really true relationships from the population. So another way of saying this is that looking at trends in the data artificially increases the rate of Type I  errors.
 
+Generally there's no agreed upon method for controlling the rate of type I error in post-hoc tests. A conservative method, like the Bonferroni method, will guard against type I errors at the expense of type II errors, this will always be a tradeoff, but the more data we have, the lower we can make both of our errors simultaneously. 
+
+There are other methods for post-hoc tests, including Fisher's Protected Least Significant Difference, or LSD method, and the Sheffe method in addition to the 2 bring out here. 
+
 ## Tukey Test ##
 
 Tukey's Test, also known as Tukey's Honestly Significant Difference (HSD) test, is a statistical method used for post-hoc comparisons in the context of analysis of variance (ANOVA). It is designed to determine which specific group means are significantly different from each other after an ANOVA test has indicated that there are significant differences among group means. Tukey's Test is particularly useful when you want to control the family-wise error rate (FWER) while making multiple pairwise comparisons.
@@ -83,3 +87,6 @@ $$
 After getting the adjusted significant level, we can use the adjust significant level to test whether the group means are equal.
 
 The Bonferroni Correction sometimes are conservative (especially when $m$ is large), conservative here means that it produces an $\aplha_fw$ that is too small.  We need to note if we make Type I error small, there is increase chance of making Type II errors.
+
+
+

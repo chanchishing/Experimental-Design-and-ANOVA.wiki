@@ -17,8 +17,8 @@ Tukey's Test compares the difference between each pair of group means to a criti
 
 The test calculates:
 1. The difference between each pair of group means $\underline{Y}_j - \underline{Y}_k$, where $\underline{Y}_j \gt \underline{Y}_j$. And $\underline{Y}_j$ and $\underline{Y}_k$ serve as estimators of population mean $\mu_j$ and $\mu_k$
-2. The standard error of the difference, which depends on the mean square error (MSE) from the ANOVA $\widehat{\sigma^2}=\dfrac{RSS}{n-J}$ and the sample sizes $r$ of the groups.
-3. The test statistic (denoted as $q_{j,k}$) is then compared to a critical value from the Studentized Range Distribution(SRD) parameterized by $J$ number of groups and $n-J$ degrees of freedom.
+2. The standard error of the difference $\underline{Y}_j - \underline{Y}_k$, which depends on the mean square error (MSE) from the ANOVA $\widehat{\sigma^2}=\dfrac{RSS}{n-J}$ and the sample sizes $r$ of the groups.
+3. The test statistic (denoted as $q_{j,k}$) is compared to a critical value from the Studentized Range Distribution(SRD) parameterized by $J$ number of groups and $n-J$ degrees of freedom.
 
 The formula for the test statistic is:
 \[

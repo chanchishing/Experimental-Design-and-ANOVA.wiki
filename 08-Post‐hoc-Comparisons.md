@@ -33,5 +33,38 @@ $$
 
 If the test statistics gives a RSD p-value smaller than the significant level, we have evidence that the j-k pair is not equal.  Since the Tukey Method already take into account for the inflated Type I error, we can compare all pair combinations of treatment group without working family-wise error rate. 
 
-In ```R```, we can make use of the ```ptukey()``` method to lookup the CDF of RSD to do the Tukey Test.
+In ```R```, we can make use of the ```ptukey()``` method to lookup the CDF of RSD to do the Tukey Test.  
+
+In addition, ```R``` there is also ```TukeyHSD()``` help to do Tukey test, below is an example
+
+```
+# Load the mtcars dataset
+data(mtcars)
+
+# Convert cyl to a factor (since it represents groups)
+mtcars$cyl <- as.factor(mtcars$cyl)
+
+# Perform ANOVA to test for differences in mpg across cyl
+anova_model <- aov(lm(mpg ~ cyl, data = mtcars))
+
+# Check the ANOVA results
+# call summary(anova_model) shows the ANOVA table. If the p-value is significant (e.g., < 0.05),   
+# you can proceed with Tukey's HSD test to identify which groups differ.
+summary(anova_model)
+
+# Perform Tukey's HSD test
+tukey_result <- TukeyHSD(anova_model)
+
+# Print the results
+# The output will include:
+# Pairwise comparisons between groups.
+# The difference in means (diff).
+# The lower and upper bounds of the 95% confidence interval (lwr and upr).
+# The adjusted p-value (p adj) for each comparison.
+print(tukey_result)
+
+# Plot the Tukey HSD results
+plot(tukey_result, las = 1)
+```  
+
 

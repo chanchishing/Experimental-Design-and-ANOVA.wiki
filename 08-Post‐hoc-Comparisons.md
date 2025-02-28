@@ -10,7 +10,7 @@ Tukey's Test, also known as Tukey's Honestly Significant Difference (HSD) test, 
 Tukey's Test compares the difference between each pair of group means to a critical value, which is based on the Studentized Range Distribution(SRD). It accounts for the fact that multiple comparisons are being made and adjusts for the increased risk of Type I errors.
 
 - Tukey's Test is especially appropriate when:
-   - You have equal (balanced) sample sizes (no. of replications) across groups (though it can be adjusted for unequal sample sizes using modified version of the test, Tukey-Cramer Test).
+   - You have equal (balanced) sample sizes (no. of replications) across groups (for unequal sample sizes, there is a modified version of Tukey Test namely, Tukey-Cramer Test, able to handle unequal sample sizes).
    - The data meet the assumptions of ANOVA (normality, homogeneity of variances, and independence).
    - You want to control the overall Type I error rate (false positives) across all pairwise comparisons.
 

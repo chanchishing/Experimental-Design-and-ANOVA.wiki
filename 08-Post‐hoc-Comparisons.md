@@ -35,7 +35,7 @@ If the test statistics gives a RSD p-value smaller than the significant level, w
 
 In ```R```, we can make use of the ```ptukey()``` method to lookup the CDF of RSD to do the Tukey Test.  
 
-In addition, ```R``` there is also ```TukeyHSD()``` help to do Tukey test, below is an example
+In addition, there is also ```TukeyHSD()``` function in ```R``` help to do Tukey test, without the need to code all the calculations.  Below is an example
 
 ```
 # Load the mtcars dataset

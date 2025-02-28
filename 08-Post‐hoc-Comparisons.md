@@ -31,29 +31,7 @@ $$
 \end{alignat*}
 $$
 
-If the test statistics gives a RSD p-value smaller than the significant level, we have evidence that the j-k pair is not equal.  Since the Tukey Method already take into account for the inflated Type I error, we can compare all pair combinations of treatment group. 
+If the test statistics gives a RSD p-value smaller than the significant level, we have evidence that the j-k pair is not equal.  Since the Tukey Method already take into account for the inflated Type I error, we can compare all pair combinations of treatment group without working family-wise error rate. 
 
+In ```R```, we can make use of the ```ptukey()``` to lookup the CDF of RSD to do the Tukey Test.
 
-```ptukey()```
-
-### Steps in Tukey's Test
-1. **Perform ANOVA**: First, conduct an ANOVA to determine if there are significant differences among group means. If the ANOVA result is not significant, there is no need for post-hoc tests.
-2. **Calculate the HSD**: Use the formula above to compute the critical HSD value.
-3. **Compare pairwise differences**: For each pair of group means, calculate the difference and compare it to the HSD value.
-4. **Interpret results**: If the difference between two means is larger than the HSD, conclude that the two groups are significantly different.
-
-### Assumptions
-Tukey's Test relies on the same assumptions as ANOVA:
-1. **Normality**: The data within each group should be approximately normally distributed.
-2. **Homogeneity of variances**: The variances across groups should be equal (homoscedasticity). This assumption can be tested using Levene's test or Bartlett's test.
-3. **Independence**: Observations should be independent of each other.
-
-If these assumptions are violated, alternative post-hoc tests (e.g., Games-Howell for unequal variances) may be more appropriate.
-
-### Advantages of Tukey's Test
-- **Controls the family-wise error rate**: It ensures that the overall Type I error rate remains at the desired level (e.g., 0.05) across all pairwise comparisons.
-- **Simplicity**: It is easy to implement and interpret.
-- **Works well for balanced designs**: It is particularly effective when sample sizes are equal across groups.
-
-### Limitations
-- **Assumes equal variances**: If variances are unequal, Tukey's

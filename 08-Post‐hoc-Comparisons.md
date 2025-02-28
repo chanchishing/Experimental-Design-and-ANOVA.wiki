@@ -20,7 +20,7 @@ The test calculates:
 2. The standard error of the difference $\underline{Y}_j - \underline{Y}_k$, which depends on the mean square error (MSE) from the ANOVA $\widehat{\sigma^2}=\dfrac{RSS}{n-J}$ and the no of replications, $r$ (sample size), of each groups, which assumed to be the same (balanced).
 3. The test statistic (denoted as $q_{j,k}$) is compared to a critical value from the Studentized Range Distribution(SRD) parameterized by $J$ number of groups and $n-J$ degrees of freedom.
 
-The Tukey method test statistic,$q_{j,k}$, is:
+The Tukey method test statistic, $q_{j,k}$, is:
 
 $$
 \begin{alignat*}{4}

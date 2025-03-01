@@ -90,8 +90,36 @@ The Bonferroni Correction sometimes are conservative (especially when $m$ is lar
 
 
 ```
-pairwise.t.test(...,p.adjust.method="bonferroni",...)
+# Load the mtcars dataset (it's built-in to R)
+data(mtcars)
+
+# Ensure that the 'cyl' variable is treated as a factor (grouping variable)
+mtcars$cyl <- factor(mtcars$cyl)
+
+# Perform the pairwise t-test with Bonferroni correction
+pairwise.t.test(
+  x = mtcars$mpg,
+  g = mtcars$cyl,
+  p.adjust.method = "bonferroni"
+)
 ```
+
+Suppose we get the below result from pairwise.t.test() [This is just an invented output to explain output interpretation not actual output result from the mtcar dataset.]
+
+```
+   4        6
+6  0.2084   -
+8  0.0002   0.0009
+```
+
+This output shows the adjusted p-values for the pairwise comparisons:
+
+- Comparison between 4 and 6 cylinders: The adjusted p-value is approximately 0.2084. If your significance level is 0.05, this suggests that there is no statistically significant difference in mean mpg between cars with 4 cylinders and cars with 6 cylinders after Bonferroni correction.
+
+- Comparison between 4 and 8 cylinders: The adjusted p-value is approximately 0.0002. This is less than 0.05, indicating a statistically significant difference in mean mpg between cars with 4 cylinders and cars with 8 cylinders after Bonferroni correction.
+
+- Comparison between 6 and 8 cylinders: The adjusted p-value is approximately 0.0009. This is also less than 0.05, indicating a statistically significant difference in mean mpg between cars with 6 cylinders and cars with 8 cylinders after Bonferroni correction.
+
 
 ```
 p.adjust()

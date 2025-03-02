@@ -86,7 +86,7 @@ $$
 
 After getting the adjusted significant level, we can use the adjust significant level to test whether the group means are equal.
 
-The Bonferroni Correction sometimes are conservative (especially when $m$ is large), conservative here means that it produces an $\alpha_{fw}$ that is too small.  We need to note if we make Type I error small, there is increase chance of making Type II errors.
+The Bonferroni Correction sometimes are conservative (especially when $m$ is large), conservative here means that it produces an $\alpha_{Benferroni}$ that is too small.  We need to note if we make Type I error small, there is increase chance of making Type II errors.
 
 
 ```
@@ -96,6 +96,10 @@ data(mtcars)
 # Ensure that the 'cyl' variable is treated as a factor (grouping variable)
 mtcars$cyl <- factor(mtcars$cyl)
 
+# Code on verifying Full F-test of the ANOVA model is significant, not shown here
+# ... 
+
+# After confirming ANOVA result is significant, ...
 # Perform the pairwise t-test with Bonferroni correction
 pairwise.t.test(
   x = mtcars$mpg,

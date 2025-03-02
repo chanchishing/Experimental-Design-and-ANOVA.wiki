@@ -138,6 +138,10 @@ model <- lm(mpg ~ factor(cyl), data = mtcars) # Treat cyl as categorical
 # Get the summary
 model_summary <- summary(model)
 
+# Code on verifying Full F-test of the ANOVA model is significant, not shown here
+# ... 
+
+# After confirming ANOVA result is significant, ...
 # Extract the p-values
 p_values <- coef(model_summary)[, "Pr(>|t|)"]
 

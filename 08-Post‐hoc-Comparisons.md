@@ -89,6 +89,8 @@ After getting the adjusted significant level, we can use the adjust significant 
 The Bonferroni Correction sometimes are conservative (especially when $m$ is large), conservative here means that it produces an $\alpha_{Benferroni}$ that is too small.  We need to note if we make Type I error small, there is increase chance of making Type II errors.
 
 
+### ```R``` example using pairwise.t.test() ###
+
 ```
 # Load the mtcars dataset (it's built-in to R)
 data(mtcars)
@@ -124,7 +126,25 @@ This output shows the adjusted p-values for the pairwise comparisons:
 
 - Comparison between 6 and 8 cylinders: The adjusted p-value is approximately 0.0009. This is also less than 0.05, indicating a statistically significant difference in mean mpg between cars with 6 cylinders and cars with 8 cylinders after Bonferroni correction.
 
+### ```R``` example using p.adjust() ###
 
 ```
-p.adjust()
+# Load the mtcars dataset (built-in to R)
+data(mtcars)
+
+# Fit a linear model with cyl as a factor (important!)
+model <- lm(mpg ~ factor(cyl), data = mtcars) # Treat cyl as categorical
+
+# Get the summary
+model_summary <- summary(model)
+
+# Extract the p-values
+p_values <- coef(model_summary)[, "Pr(>|t|)"]
+
+# Adjust p-values using Bonferroni
+# You can replace "bonferroni" with any of the other adjustment mentioned supported by p.adjust()
+adjusted_p_values <- p.adjust(p_values, method = "bonferroni")
+
+# Print the adjusted p-values to see if the adjusted p-value is smaller than the FER
+print(adjusted_p_values)
 ```

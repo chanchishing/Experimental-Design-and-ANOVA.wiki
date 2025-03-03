@@ -18,8 +18,9 @@ Power of a statistical test is affected by
 Other factors being equal, increased Sample size increases Power of test.  In doing ANOVA we can determine the Power of our Test by the sample size or determine the sample size in order to achieve the desired Power of our test.
 
 2. Effective size
-Effective size is the differences across mean.  Other factors being equal, tor a bigger effective size we will have a bigger Power of Test.  But since Effective size is determined by the nature of the response, we often don't have control of its value and therefore cannot adjust it to control Power of Test
+Effective size is the differences across mean.  Other factors being equal, for a bigger effective size we will have a bigger Power of Test.  But since Effective size is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
 
 3. Variability
+Power is also affected by within group Variability.  Other factors being equal, a bigger within Variability will have a bigger Power Test.  Similar to Effective size, Variability is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
 
 4. Significance level

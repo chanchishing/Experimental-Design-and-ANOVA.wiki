@@ -1,4 +1,4 @@
-# Power of a Statistical Test #
+### Power of a Statistical Test ###
 
 Power of a statistical test is the ability of a test to identify the Alternative hypothesis, $H_1$ is true.  That is probability to reject the Null hypothesis when the Alternative Hypothesis is true, we can express this idea into a conditional probability expression as below.
 
@@ -10,3 +10,16 @@ $$
 &&                      &= 1 - \beta && \beta \text{ is often used as short form of }P(\text{Fail to Reject } \\
 \end{alignat*}
 $$
+
+### Factors that affect Power of Test ###
+Power of a statistical test is affected by
+
+1. Sample size
+Other factors being equal, increased Sample size increases Power of test.  In doing ANOVA we can determine the Power of our Test by the sample size or determine the sample size in order to achieve the desired Power of our test.
+
+2. Effective size
+Effective size is the differences across mean.  Other factors being equal, tor a bigger effective size we will have a bigger Power of Test.  But since Effective size is determined by the nature of the response, we often don't have control of its value and therefore cannot adjust it to control Power of Test
+
+3. Variability
+
+4. Significance level

@@ -45,3 +45,18 @@ Fix the significant level, the target test power, variability (from expert knowl
 It is recommended the above analyses should be done before collecting the actual data (Prospective/A-priori Power Analyses) instead of after collecting the data (Retrospective/Post-hoc Power Analyses)
 
 For a balanced (same number of samples/replicates in all groups) ANOVA, the ```power.anova.test()``` method of ```R``` can help to do the above two power analyses.  For un-balanced ANOVA, we will have to do simulation to do Power Analyses.
+
+```
+#say we have 3 groups and want to test if the group mean is 30, 40, 35
+#and we know that the within-group variance is 8^2
+
+groupmeans=c(30,40,35)
+withInVar=8^2
+
+#set the power parameter to NULL and R will calculate the power of the test for us
+power.anova.test(groups=length(groupmeans),between.var=var(groupmeans),within.var=withInVar,power=NULL,sig.level=0.05,n=9)
+
+#set n(no. of replicates) to NULL and power=0.8, R will calculate the no. of replicates required to get the power of 80%
+power.anova.test(groups=length(groupmeans),between.var=var(groupmeans),within.var=withInVar,power=0.8,sig.level=0.05,n=NULL)
+
+```

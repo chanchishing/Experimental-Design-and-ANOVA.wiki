@@ -52,11 +52,21 @@ For a balanced (same number of samples/replicates in all groups) ANOVA, the ```p
 
 groupmeans=c(30,40,35)
 withInVar=8^2
+alpha=0.05
 
-#set the power parameter to NULL and R will calculate the power of the test for us
-power.anova.test(groups=length(groupmeans),between.var=var(groupmeans),within.var=withInVar,power=NULL,sig.level=0.05,n=9)
+#set the power parameter to NULL and R will calculate the power of the test for us if our sample size in each group is 9 as below
+power.anova.test(groups=length(groupmeans),
+                 between.var=var(groupmeans),
+                 within.var=withInVar,
+                 power=NULL,
+                 sig.level=alpha,
+                 n=9) 
 
-#set n(no. of replicates) to NULL and power=0.8, R will calculate the no. of replicates required to get the power of 80%
-power.anova.test(groups=length(groupmeans),between.var=var(groupmeans),within.var=withInVar,power=0.8,sig.level=0.05,n=NULL)
-
+#set n(no. of replicates) to NULL and power=0.8, R will return the no. of replicates (n in float) required to get the power of 80% and we can round up the returned float to an integer to get the no. of replicates needed
+power.anova.test(groups=length(groupmeans),
+                 between.var=var(groupmeans),
+                 within.var=withInVar,
+                 power=0.8,
+                 sig.level=alpha,
+                 n=NULL)
 ```

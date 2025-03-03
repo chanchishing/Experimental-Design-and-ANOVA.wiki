@@ -42,13 +42,13 @@ We can fix the significant level, the sample size, variability (from expert know
 
 Fix the significant level, the target test power, variability (from expert knowledge, previous studies), effective size (from expert knowledge, previous studies) to estimate sample/replication size to achieve the desired power of test
 
-It is recommended the above analyses should be done before collecting the actual data (Prospective/A-priori Power Analyses) instead of after collecting the data (Retrospective/Post-hoc Power Analyses)
+It is recommended the above analyses should be done before collecting the actual data (Prospective/A-priori Power Analyses) instead of after collecting the data (Retrospective/Post-hoc Power Analyses) i.e. We should do the Power analyses before seeing the sample group mean.
 
-For a balanced (same number of samples/replicates in all groups) ANOVA, the ```power.anova.test()``` method of ```R``` can help to do the above two power analyses.  For un-balanced ANOVA, we will have to do simulation to do Power Analyses.
+For a balanced (same number of samples/replicates in all groups) ANOVA, the ```power.anova.test()``` method of ```R``` can help to do the above two power analyses.  For un-balanced ANOVA, we will have to run simulation to do Power Analyses.
 
 ```
-#say we have 3 groups and want to test if the group mean is 30, 40, 35
-#and we know that the within-group variance is 8^2
+#Say before seeing the sample group mean, we want to test if the group mean is 30, 40, 35
+#and we know from previous study that the within-group variance is 8^2
 
 groupmeans=c(30,40,35)
 withInVar=8^2

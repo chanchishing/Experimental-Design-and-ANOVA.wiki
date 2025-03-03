@@ -15,12 +15,18 @@ $$
 Power of a statistical test is affected by
 
 1. Sample size
+
 Other factors being equal, increased Sample size increases Power of test.  In doing ANOVA we can determine the Power of our Test by the sample size or determine the sample size in order to achieve the desired Power of our test.
 
 2. Effective size
+
 Effective size is the differences across mean.  Other factors being equal, for a bigger effective size we will have a bigger Power of Test.  But since Effective size is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
 
 3. Variability
+
 Power is also affected by within group Variability.  Other factors being equal, a bigger within Variability will decrease the Power of test.  Similar to Effective size, Variability is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
 
 4. Significance level
+
+As there is an inherent trade-off between Type I and Type II errors, other factors being equal, increasing the Significant Level (easier to commit Type  I error), a larger value of $\alpha$ of a test will decrease the rate of Type II error and as result we will have a higher Power test.
+

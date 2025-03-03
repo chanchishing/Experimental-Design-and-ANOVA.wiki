@@ -1,6 +1,6 @@
 ### Power of a Statistical Test ###
 
-Power of a statistical test is the ability of a test to identify the Alternative hypothesis, $H_1$ is true.  That is probability to reject the Null hypothesis when the Alternative Hypothesis is true, we can express this idea into a conditional probability expression as below.
+Power of a statistical test is the ability of a test to identify the Alternative hypothesis, $H_1$ is true.  That is probability to reject the Null hypothesis when the Alternative Hypothesis is true, we can express this idea into a conditional probability expression as below.  In general, has a rule of thumb, we want to achieve a Power of test of 80%, so as our test/experiment is more likely reproducible.  Claims based on test with a too-low power that cannot be reproduce result, may lead to ethical concerns.
 
 $$
 \begin{alignat*}{4}
@@ -14,19 +14,19 @@ $$
 ### Factors that affect Power of Test ###
 Power of a statistical test is affected by
 
-1. Sample size
+**1. Sample size**
 
 Other factors being equal, increased Sample size increases Power of test.  In doing ANOVA we can determine the Power of our Test by the sample size or determine the sample size in order to achieve the desired Power of our test.
 
-2. Effective size
+**2. Effective size**
 
 Effective size is the differences across mean.  Other factors being equal, for a bigger effective size we will have a bigger Power of Test.  But since Effective size is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
 
-3. Variability
+**3. Variability**
 
 Power is also affected by within group Variability.  Other factors being equal, a bigger within Variability will decrease the Power of test.  Similar to Effective size, Variability is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
 
-4. Significance level
+**4. Significance level**
 
-As there is an inherent trade-off between Type I and Type II errors, other factors being equal, increasing the Significant Level (easier to commit Type  I error), a larger value of $\alpha$ of a test will decrease the rate of Type II error and as result we will have a higher Power test.
+As there is an inherent trade-off between Type I and Type II errors, other factors being equal, increasing the Significant Level (easier to commit Type  I error), a larger value of $\alpha$ of a test will decrease the rate of Type II error and as result we will have a higher Power test.  We are able to choose the Significant level of our test and we should balance the Significant level and Power of test that is tolerable in both ends.
 

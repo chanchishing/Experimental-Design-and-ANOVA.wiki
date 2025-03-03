@@ -32,13 +32,16 @@ As there is an inherent trade-off between Type I and Type II errors, other facto
 
 ### Power Analyses of Test ###
 
-Given the above we can do power Analuses to 
+With the above we can do power Analyses to 
 
 **1. Estimate the power of a study design**
 
 We can fix the significant level, the sample size, variability (from expert knowledge, previous studies), effective size (from expert knowledge, previous studies) to estimate the Power of test; OR
 
-**2. Estimate the sample/replication size needed to achieve a specific power ** 
+**2. Estimate the sample/replication size needed to achieve a specific power** 
 
 Fix the significant level, the target test power, variability (from expert knowledge, previous studies), effective size (from expert knowledge, previous studies) to estimate sample/replication size to achieve the desired power of test
 
+It is recommended the above analyses should be done before collecting the actual data (Prospective/A-priori Power Analyses) instead of after collecting the data (Retrospective/Post-hoc Power Analyses)
+
+For a balanced (same number of samples/replicates in all groups) ANOVA, the ```power.anova.test()``` method of ```R``` can help to do the above two power analyses.  For un-balanced ANOVA, we will have to do simulation to do Power Analyses.

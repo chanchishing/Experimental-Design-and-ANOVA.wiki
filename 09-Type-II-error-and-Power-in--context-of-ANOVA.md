@@ -28,5 +28,5 @@ Power is also affected by within group Variability.  Other factors being equal, 
 
 **4. Significance level**
 
-As there is an inherent trade-off between Type I and Type II errors, other factors being equal, increasing the Significant Level (easier to commit Type  I error), a larger value of $\alpha$ of a test will decrease the rate of Type II error and as result we will have a higher Power test.  We are able to choose the Significant level of our test and we should balance the Significant level and Power of test that is tolerable in both ends.
+As there is an inherent trade-off between Type I and Type II errors, other factors being equal, increasing the Significant Level (easier to commit Type  I error), a larger value of $\alpha$ of a test will decrease the rate of Type II error and as result we will have a higher Power test.  We are able to choose the Significant level of our test and we should balance the Significant level and Power of test that is tolerable at both ends.
 

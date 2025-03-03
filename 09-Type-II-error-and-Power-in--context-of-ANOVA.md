@@ -30,3 +30,15 @@ Power is also affected by within group Variability.  Other factors being equal, 
 
 As there is an inherent trade-off between Type I and Type II errors, other factors being equal, increasing the Significant Level (easier to commit Type  I error), a larger value of $\alpha$ of a test will decrease the rate of Type II error and as result we will have a higher Power test.  We are able to choose the Significant level before our test and we should balance the Significant level and Power of test that is tolerable at both ends.
 
+### Power Analyses of Test ###
+
+Given the above we can do power Analuses to 
+
+**1. Estimate the power of a study design**
+
+We can fix the significant level, the sample size, variability (from expert knowledge, previous studies), effective size (from expert knowledge, previous studies) to estimate the Power of test; OR
+
+**2. Estimate the sample/replication size needed to achieve a specific power ** 
+
+Fix the significant level, the target test power, variability (from expert knowledge, previous studies), effective size (from expert knowledge, previous studies) to estimate sample/replication size to achieve the desired power of test
+

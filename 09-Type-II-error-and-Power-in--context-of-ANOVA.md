@@ -48,14 +48,16 @@ For a balanced (same number of samples/replicates in all groups) ANOVA, the ```p
 
 ```
 #For a treatment with 3 levels and before seeing the sample group mean
-#we want to test if the group mean of the 3 level is 30, 40, 35 with a significant level of 0.05
-#And we also know from previous study that the within-group variance is 8^2
+#we want to test if the group mean of the 3 level is 30, 40, 35 with a
+#significant level of 0.05.  And we also know from previous study that
+#the within-group variance is 8^2
 
 groupmeans=c(30,40,35)
 withInVar=8^2
 alpha=0.05
 
-#set the power parameter to NULL and R will calculate the power of the test for us if our sample size in each group is 9 as below
+#set the power parameter to NULL and R will calculate the power of the test
+#for us if our sample size in each group is 9 as below
 power.anova.test(groups=length(groupmeans),
                  between.var=var(groupmeans),
                  within.var=withInVar,
@@ -63,8 +65,9 @@ power.anova.test(groups=length(groupmeans),
                  sig.level=alpha,
                  n=9) 
 
-#set n(no. of replicates) to NULL and power=0.8, R will return the no. of replicates required to get the power of 80% (return n in float)
-#we can then round up the returned float to an integer to get the no. of replicates needed
+#set n(no. of replicates) to NULL and power=0.8, R will return the no. of replicates
+#required to get the power of 80% (return n in float).  We can then round up the returned
+#float to an integer to get the no. of replicates needed
 power.anova.test(groups=length(groupmeans),
                  between.var=var(groupmeans),
                  within.var=withInVar,

@@ -21,6 +21,6 @@ Other factors being equal, increased Sample size increases Power of test.  In do
 Effective size is the differences across mean.  Other factors being equal, for a bigger effective size we will have a bigger Power of Test.  But since Effective size is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
 
 3. Variability
-Power is also affected by within group Variability.  Other factors being equal, a bigger within Variability will have a bigger Power Test.  Similar to Effective size, Variability is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
+Power is also affected by within group Variability.  Other factors being equal, a bigger within Variability will decrease the Power of test.  Similar to Effective size, Variability is determined by the nature of the response (or sometimes how the experiment is conducted), we often don't have control of its value and therefore cannot adjust it to control Power of Test
 
 4. Significance level

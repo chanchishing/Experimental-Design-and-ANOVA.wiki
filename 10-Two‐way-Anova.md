@@ -7,4 +7,20 @@ Two-way ANOVA study the influence of two independent variables (factors) on a si
 
 Two-way ANOVA is useful in experiments with two categorical independent variables and a continuous dependent variable, and like one-way ANOVA, it assumes normality, homogeneity of variances, and independence of observations.
 
-### The Mean Model ###
+### Two-way ANOVA model ###
+
+Suppose that we have a reponsible variable $y$ that has two factors; the first factor $\tau_j$ is a fractor at $j=1,\cdots,J$ levels and another factor $\alpha_k$ at $k=1,\cdots,K$ levels.  we can model the Two-way ANOVA in in two equivalent ways ***The Mean Model*** and **The Effect Model**. 
+
+### 1. The Mean Model ###
+
+$$
+\begin{alignat*}{4}
+&& y_{ijk} &= \mu_{jk} + \epsilon_{ijk} && \\
+&&         &\text{where } && \\
+&&         &\text{$y_{ijk}$ is the i-th observation of $y$ for $\tau_{j}=j$ and $\alpha_{k}=k$}  && \\
+&&         &\text{$\mu_{jk}$ is the population mean of $y$ for the group $\tau_{j}=j$ and $\alpha_{k}=k$} && \\
+&&         &\text{$\epsilon_{ijk}$ is the error term and it is normally distributed} && \\
+&&         &\text{with a constant variance i.e. $\epsilon_{ijk} \sim N(0,\sigma^2)$} && \\
+\end{alignat*}
+$$
+

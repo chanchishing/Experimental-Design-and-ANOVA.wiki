@@ -65,6 +65,8 @@ $$
 \end{alignat*}
 $$
 
+Interpretation of model parameters:
+
 |            | $\tau_1$ | $\tau_2$ | $\tau_3$ |
 | ---------- | -------- | -------- | -------- |
 | $\alpha_1$ | $\mu_{1,1}=(\beta_0)$         | $\mu_{2,1}=(\beta_0)+\beta_1$          | $\mu_{3,1}=(\beta_0)+\beta_2$ |

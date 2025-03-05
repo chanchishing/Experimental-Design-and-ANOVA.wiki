@@ -37,7 +37,7 @@ $$
 &&         &\text{where } && \\
 &&         &\text{$\mu$ is the grand mean, it is the mean across all measurement regardless of grouping} && \\
 &&         &\text{$\tau_j$ is the true difference between $\mu$ and the mean of the response in the $j$-th level of the $\tau$ factor, holding $\alpha$ constant}  && \\
-&&         &\text{$\alpha_k$ is the true difference between the $\mu$ and the mean of the response in the $k$-th level of the $\alpha$ factor, holding $\tau$ constant}  && \\
+&&         &\text{$\alpha_k$ is the true difference between $\mu$ and the mean of the response in the $k$-th level of the $\alpha$ factor, holding $\tau$ constant}  && \\
 &&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
 \end{alignat*}
 $$

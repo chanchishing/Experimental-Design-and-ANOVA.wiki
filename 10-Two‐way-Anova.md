@@ -21,8 +21,7 @@ $$
 &&         &\text{where } && \\
 &&         &\text{$y_{ijk}$ is the i-th measurement of the data of $y$ for $j$-th group of $\tau$ and $k$-th group of $\alpha$}  && \\
 &&         &\text{$\mu_{jk}$ is the population mean of $y$ for the group $j$ intersecting $k$} && \\
-&&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed} && \\
-&&         &\text{with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
+&&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$}  && \\
 \end{alignat*}
 $$
 
@@ -39,7 +38,6 @@ $$
 &&         &\text{$\mu$ is the grand mean, it is the mean across all measurement regardless of grouping} && \\
 &&         &\text{$\tau_j$ is the true difference between the grand mean and the mean of the response in the $j$-th level of the $\tau$ factor, holding $\alpha$ constant}  && \\
 &&         &\text{$\alpha_k$ is the true difference between the grand mean and the mean of the response in the $k$-th level of the $\alpha$ factor, holding $\tau$ constant}  && \\
-&&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed} && \\
-&&         &\text{with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
+&&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
 \end{alignat*}
 $$

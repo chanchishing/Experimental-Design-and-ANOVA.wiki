@@ -60,7 +60,7 @@ $$
 &&     &\text{$\tau$ and $\alpha$ are indicator variables of the two factors} && \\
 &&     &\text{The second subscript of indicator variables is the respective level of the factor}  && \\
 &&     &\text{The second subscript start at 2 for similar reason of one-way ANOVA, where} && \\
-&&     &\text{index $1$ is reserve of the 'base' level of comparison and is is omitted in the model}  && \\
-&&     &\text{to avoid un-identifiable Hat Matrix in looking of "Least Square" solutions of $\beta$'s} && \\
+&&     &\text{index $1$ is reserve of the 'base' level of comparison and is omitted in the model}  && \\
+&&     &\text{to avoid singular (no inverse) Hat Matrix in looking of "Least Square" solutions of $\beta$'s} && \\
 \end{alignat*}
 $$

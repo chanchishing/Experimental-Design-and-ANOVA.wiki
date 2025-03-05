@@ -64,3 +64,9 @@ $$
 &&     &\text{to avoid singular (no inverse) Hat Matrix in looking of "Least Square" solutions of $\beta$'s} && \\
 \end{alignat*}
 $$
+
+|            | $\tau_1$ | $\tau_2$ | $\tau_3$ |
+| ---------- | -------- | -------- | -------- |
+| $\alpha_1$ | $250    |
+| $\alpha_2$ | $80     |
+

@@ -67,15 +67,9 @@ $$
 
 Interpretation of model parameters:
 
-|            | $\tau_1$ | $\tau_2$ | $\tau_3$ |
-| ---------- | -------- | -------- | -------- |
-| $\alpha_1$ | $\mu_{1,1}=(\beta_0)$         | $\mu_{2,1}=(\beta_0)+\beta_1$          | $\mu_{3,1}=(\beta_0)+\beta_2$ |
-| $\alpha_2$ | $\mu_{1,2}=(\beta_0+\beta_3)$ | $\mu_{1,2}=(\beta_0+\beta_3) +\beta_1$ | $\mu_{3,2}=(\beta_0+\beta_3) +\beta_2$
-
-
 <table>
     <tr>
-        <th class="header" rowspan="2">Two-Way ANOVA</th>
+        <th class="header" rowspan="2"></th>
         <th class="header" colspan="3">Factor τ</th>
     </tr>
     <tr>
@@ -85,14 +79,14 @@ Interpretation of model parameters:
     </tr>
     <tr>
         <th class="header">α=Level 1</th>
-        <th>μ<sub>1,1</sub> = β<sub>0</sub></th>
-        <th>μ<sub>1,2</sub> = β<sub>0</sub> + β<sub>1</sub></th>
-        <th>μ<sub>1,3</sub> = β<sub>0</sub> + β<sub>2</sub></th>
+        <th>μ<sub>1,1</sub> = (β<sub>0</sub>)</th>
+        <th>μ<sub>2,1</sub> = (β<sub>0</sub>) + β<sub>1</sub></th>
+        <th>μ<sub>3,1</sub> = (β<sub>0</sub>) + β<sub>2</sub></th>
     </tr>
     <tr>
         <th class="header">α=Level 2</th>
-        <th>μ<sub>2,1</sub> = β<sub>0</sub> + β<sub>3</sub></th>
-        <th>μ<sub>2,2</sub> = β<sub>0</sub> + β<sub>1</sub> + β<sub>3</sub></th>
-        <th>μ<sub>2,3</sub> = β<sub>0</sub> + β<sub>2</sub> + β<sub>3</sub></th>
+        <th>μ<sub>1,2</sub> = (β<sub>0</sub> + β<sub>3</sub>)</th>
+        <th>μ<sub>2,2</sub> = (β<sub>0</sub> + β<sub>3</sub>) + β<sub>1</sub></th>
+        <th>μ<sub>3,2</sub> = (β<sub>0</sub> + β<sub>3</sub>) + β<sub>2</sub></th>
     </tr>
 </table>

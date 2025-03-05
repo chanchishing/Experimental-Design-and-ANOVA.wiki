@@ -28,14 +28,17 @@ $$
 
 ### 2. The Effect Model ###
 
-The Effect Model tells you ... 
+Assuming there is no interaction between $\tau$ and $\alpha$, the Effect Model tells you ... 
+
+this Tau j as the effect of the jth level of the Tau factor adjusting for Alpha. 
 
 $$
 \begin{alignat*}{4}
-&& y_{ijk} &= \mu_{jk} + \epsilon_{ijk} && \\
+&& y_{ijk} &= \mu + \tau_j + \alpha_k + \epsilon_{ijk} && \\
 &&         &\text{where } && \\
-&&         &\text{$y_{ijk}$ is the i-th measurement of the data of $y$ for $j$-th group of $\tau$ and $k$-th group of $\alpha$}  && \\
-&&         &\text{$\mu_{jk}$ is the population mean of $y$ for the group $j$ intersecting $k$} && \\
+&&         &\text{$\mu$ is the grand mean, it is the mean across all measurement regardless of grouping} && \\
+&&         &\text{$\tau_j$ is the true difference between the grand mean and the mean of the response in the $j$-th level of the $\tau$ factor, holding $\alpha$ constant}  && \\
+&&         &\text{$\alpha_k$ is the true difference between the grand mean and the mean of the response in the $k$-th level of the $\alpha$ factor, holding $\tau$ constant}  && \\
 &&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed} && \\
 &&         &\text{with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
 \end{alignat*}

@@ -39,5 +39,6 @@ $$
 &&         &\text{$\tau_j$ is the true difference between $\mu$ and the mean of the response in the $j$-th level of the $\tau$ factor, holding $\alpha$ constant}  && \\
 &&         &\text{$\alpha_k$ is the true difference between $\mu$ and the mean of the response in the $k$-th level of the $\alpha$ factor, holding $\tau$ constant}  && \\
 &&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
+&&         &\text{Also note: $\sum \tau_j = \sum \alpha_k=0$} && \\
 \end{alignat*}
 $$

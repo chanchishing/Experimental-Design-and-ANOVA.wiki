@@ -20,7 +20,7 @@ $$
 &&         &\text{$y_{ijk}$ is the i-th measurement of the data of $y$ for $j$-th group of $\tau$ and $k$-th group of $\alpha$}  && \\
 &&         &\text{$\mu_{jk}$ is the population mean of $y$ for the group $j$ cross $k$} && \\
 &&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed} && \\
-&&         &\text{with a constant variance i.e. $\epsilon_{ijk} \sim N(0,\sigma^2)$} && \\
+&&         &\text{with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
 \end{alignat*}
 $$
 

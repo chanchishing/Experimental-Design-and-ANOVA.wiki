@@ -27,7 +27,7 @@ $$
 
 ### 2. The Effect Model ###
 
-Assuming there is no interaction between $\tau$ and $\alpha$, the Effect Model said each measurement can be described as a combination of systematic deviations from a grand mean,$\mu$. Some of those deviations will be due to the factor $\tau$ and others due to the factor $\alpha and a random deviation from each one of the effects.
+Assuming there is no interaction between $\tau$ and $\alpha$, the Effect Model said each measurement can be described as a combination of systematic deviations from a grand mean, $\mu$. Some of those deviations will be due to the factor $\tau$ and others due to the factor $\alpha$ and a random deviation from each one of the effects.
 
 $$
 \begin{alignat*}{4}

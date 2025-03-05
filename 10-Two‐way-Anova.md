@@ -17,9 +17,9 @@ $$
 \begin{alignat*}{4}
 && y_{ijk} &= \mu_{jk} + \epsilon_{ijk} && \\
 &&         &\text{where } && \\
-&&         &\text{$y_{ijk}$ is the i-th observation of $y$ for $\tau_{j}=j$ and $\alpha_{k}=k$}  && \\
-&&         &\text{$\mu_{jk}$ is the population mean of $y$ for the group $\tau_{j}=j$ and $\alpha_{k}=k$} && \\
-&&         &\text{$\epsilon_{ijk}$ is the error term and it is normally distributed} && \\
+&&         &\text{$y_{ijk}$ is the i-th measurement of the data of $y$ for $j$-th group of $\tau$ and $k$-th group of $\alpha$}  && \\
+&&         &\text{$\mu_{jk}$ is the population mean of $y$ for the group $j$ cross $k$} && \\
+&&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed} && \\
 &&         &\text{with a constant variance i.e. $\epsilon_{ijk} \sim N(0,\sigma^2)$} && \\
 \end{alignat*}
 $$

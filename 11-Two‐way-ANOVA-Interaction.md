@@ -14,5 +14,8 @@ An **interaction plot** is used to visualize the interaction effects between two
 
 
 
-<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/.png"  width="700" />
+<img src="https://github.com/chanchishing/Experimental-Design-and-ANOVA/blob/main/image/Interaction-plot%201.png"  width="400" />
 
+<img src="https://github.com/chanchishing/Experimental-Design-and-ANOVA/blob/main/image/Interaction-plot%202.png"  width="400" />
+
+<img src="https://github.com/chanchishing/Experimental-Design-and-ANOVA/blob/main/image/Interaction-plot%203.png"  width="400" />

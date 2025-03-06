@@ -14,5 +14,5 @@ An **interaction plot** is used to visualize the interaction effects between two
 
 
 
-
+<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/.png"  width="700" />
 

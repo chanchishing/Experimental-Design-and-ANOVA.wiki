@@ -13,7 +13,7 @@ An **interaction plot** is used to visualize the interaction effects between two
 - If the lines are parallel, it suggests no interaction, meaning the effect of one factor is consistent across the levels of the other factor.
 
 
-**Interpretation Example**
+**Interpretation Example 1**
 
 <img src="https://github.com/chanchishing/Experimental-Design-and-ANOVA/blob/main/image/Interaction-plot%201.png"  width="400" />
 
@@ -25,6 +25,8 @@ Conclusion
 - There might be a weak interaction, but it does not seem strong based on this plot.  
 - A **two-way ANOVA with an interaction term** would be needed to confirm whether the interaction is statistically significant.  
 
+---
+**Interpretation Example 2**
 
 
 <img src="https://github.com/chanchishing/Experimental-Design-and-ANOVA/blob/main/image/Interaction-plot%202.png"  width="400" />

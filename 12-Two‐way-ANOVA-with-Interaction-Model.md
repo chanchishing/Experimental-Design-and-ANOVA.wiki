@@ -10,8 +10,8 @@ $$
 &&         &\text{$\tau_j$ is the true difference between $\mu$ and the mean of the response in the $j$-th level of the $\tau$ factor, holding $\alpha$ constant}  && \\
 &&         &\text{$\alpha_k$ is the true difference between $\mu$ and the mean of the response in the $k$-th level of the $\alpha$ factor, holding $\tau$ constant}  && \\
 &&         &\text{$(\tau\alpha)\_{jk}$ is the interactive term. It is the true difference between the mean response at the combination of the $j$-th } && \\
-&&         &\text{level of $\tau$ and the $k$-th level of $\alpha$, and the mean response that would } && \\
-&&         &\text{be predicted by the additive effects of $\tau_j$ and $alpha_k$ alone (i.e., without interaction).} && \\
+&&         &\text{level of $\tau$ and the $k$-th level of $\alpha$, and the mean response that would be predicted by the additive effects} && \\
+&&         &\text{of $\tau_j$ and $\alpha_k$ alone (i.e., without interaction).} && \\
 &&         &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
 &&         &\text{Also note we need: $\sum \tau_j = \sum \alpha_k=0$ ;otherwise the model will be non-identifiable} && \\
 \end{alignat*}

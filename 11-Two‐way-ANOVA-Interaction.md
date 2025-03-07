@@ -19,7 +19,7 @@ An **interaction plot** is used to visualize the interaction effects between two
 
 For the above plot 
 - Although lines are not perfectly parallel, but they are close to parallel.  A strong interaction would show clear crossing or a large divergence/convergence of lines.  
-- Differences between groups are somewhat consistent, wile there is some variation, it does not appear dramatic.  
+- Differences between groups are somewhat consistent, while there is some variation, it does not appear dramatic.  
 
 Conclusion  
 - There might be a weak interaction, but it does not seem strong based on this plot.  
@@ -41,6 +41,7 @@ For the above plot
 Conclusion
 - There is interaction effect between factors A and B, meaning that the impact of A on y is different depending on the level of B.
 
+<br>
 
 <img src="https://github.com/chanchishing/Experimental-Design-and-ANOVA/blob/main/image/Interaction-plot%203.png"  width="400" />
 

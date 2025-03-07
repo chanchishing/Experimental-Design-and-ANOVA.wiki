@@ -49,6 +49,9 @@ $$
 \end{alignat*}
 $$
 
+Without the constraint $\sum \tau_j = \sum \alpha_k=0$, we could redefine $\mu$ and the $\tau_j$ (or $\alpha_k$) in infinitely many ways while keeping the model predictions the same, making it impossible to uniquely estimate the parameters (identifiable).
+
+
 ### Two-way ANOVA as a Regression Model ###
 
 Let's illustrate Two-way ANOVA as a Regression Model using an example.  Suppose we have one factor, $\tau$, with $3$ levels $\\{ 1,2,3\\}$ and another factor, $\alpha$ has $2$ levels $\\{ 1,2\\}$.  The regression form of this model is 

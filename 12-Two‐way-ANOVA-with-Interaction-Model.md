@@ -33,3 +33,13 @@ $$
 &&     &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
 \end{alignat*}
 $$
+
+Suppose the indicator variable $\tau_{i,2}$ and $\alpha_{i,2}$ are $1$, $\tau_{i,2}\alpha_{i,2}$ will also be $1$; and $\tau_{i,3}$ will be $0$. Then we will have:
+
+$$
+\begin{alignat*}{4}
+&& Y_i &= \beta_0 + \beta_1 + \beta_3 + \beta_4 + \epsilon_i && \\
+&&     &\text{we can interpret $\beta_4$ as the additional effect when level 2 of $\tau$ and level 2 of $\alpha$ are both in effect } && \\
+&&     &\text{on $Y_i$ in addition to just level 2 of $\tau$ and level 2 of $\alpha$ is in effect.} && \\
+\end{alignat*}
+$$

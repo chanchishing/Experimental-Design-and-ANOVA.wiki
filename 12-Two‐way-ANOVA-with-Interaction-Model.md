@@ -1,6 +1,6 @@
 ### Effect Model of Two-way ANOVA with Interaction ###
 
-The [Effect Model of Two-way AMOVA (w/o Interaction)](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/10-Two%E2%80%90way-ANOVA-Models-(without-Interaction)#2-the-effect-model) can be modified to model Two-way ANOVA with Interaction by adding an Interaction Term $(\tau\alpha)\_{jk}$:
+The [Effect Model of Two-way AMOVA (w/o Interaction)](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/10-Two%E2%80%90way-ANOVA-Models-(without-Interaction)#2-the-effect-model) can be modified to model Two-way ANOVA with Interaction by adding an Interaction Term, $(\tau\alpha)\_{jk}$:
 
 $$
 \begin{alignat*}{4}

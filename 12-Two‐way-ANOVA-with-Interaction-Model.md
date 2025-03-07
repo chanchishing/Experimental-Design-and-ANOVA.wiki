@@ -17,3 +17,4 @@ $$
 \end{alignat*}
 $$
 
+### Regression Model of Two-way ANOVA with Interaction ###

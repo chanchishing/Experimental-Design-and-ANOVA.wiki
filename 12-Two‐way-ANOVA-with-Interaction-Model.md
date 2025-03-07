@@ -18,3 +18,17 @@ $$
 $$
 
 ### Regression Model of Two-way ANOVA with Interaction ###
+
+Let's illustrate Two-way ANOVA with Interaction as a Regression Model using an example.  Suppose we have one factor, $\tau$, with $3$ levels $\\{ 1,2,3\\}$ and another factor, $\alpha$ has $2$ levels $\\{ 1,2\\}$.  The regression form of this model with Interaction is 
+
+$$
+\begin{alignat*}{4}
+&& Y_i &= \beta_0 + \beta_1\tau_{i,2} + \beta_2\tau_{i,3} +\beta_3\alpha_{i,2} + \epsilon_i && \\
+&&     &\text{Note} && \\
+&&     &\text{$\tau$ and $\alpha$ are indicator variables of the two factors} && \\
+&&     &\text{The second subscript of indicator variables is the respective level of the factor}  && \\
+&&     &\text{The second subscript start at 2 for similar reason of one-way ANOVA, where} && \\
+&&     &\text{index $1$ is reserve of the 'base' level of comparison and is omitted in the model}  && \\
+&&     &\text{to avoid singular (no inverse) Hat Matrix in looking of "Least Square" solutions of $\beta$'s} && \\
+\end{alignat*}
+$$

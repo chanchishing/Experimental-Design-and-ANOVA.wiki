@@ -25,10 +25,29 @@ Conclusion
 - There might be a weak interaction, but it does not seem strong based on this plot.  
 - A **two-way ANOVA with an interaction term** would be needed to confirm whether the interaction is statistically significant.  
 
----
-**Interpretation Example 2**
 
+<br>
+
+**Interpretation Example 2**
 
 <img src="https://github.com/chanchishing/Experimental-Design-and-ANOVA/blob/main/image/Interaction-plot%202.png"  width="400" />
 
+For the above plot 
+
+- Lines are not parallel, The TRUE (gray) and FALSE (black) lines diverge significantly, showing that the effect of A on y depends on B.
+- The lines cross,  at level "b" of A, the two groups behave differently, and at level "c," the gap between them becomes larger.
+- Non-uniform group differences, the difference between TRUE and FALSE is not consistent across levels of A, which suggests an interaction effect.
+
+Conclusion
+- There is interaction effect between factors A and B, meaning that the impact of A on y is different depending on the level of B.
+
+
 <img src="https://github.com/chanchishing/Experimental-Design-and-ANOVA/blob/main/image/Interaction-plot%203.png"  width="400" />
+
+For the above plot, 
+
+- Lines are not parallel,  → This indicates that factor A’s effect on y depends on factor B.
+- Opposing trends, For B = FALSE (black line): y increases as A moves from "a" to "c"; For B = TRUE (gray line): y decreases as A moves from "a" to "c". This means that the effect of A is reversed depending on whether B is TRUE or FALSE.
+
+Conclusion
+- There is interaction effect between factors A and B

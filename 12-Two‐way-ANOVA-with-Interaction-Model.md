@@ -84,4 +84,4 @@ $$
 \end{alignat*}
 $$
 
-If the p-value of the F-test is below a pre-defined significant level, then we have evidence to reject the null hypothesis and conclude there is evidence that there is interaction.  
+If the p-value of the F-test is below a pre-defined significant level, then we have evidence to reject the null hypothesis and conclude that there is interaction.  

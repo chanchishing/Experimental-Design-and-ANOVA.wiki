@@ -69,3 +69,17 @@ Further on the above, the interpretation of the model parameters of our example 
         <th>μ<sub>3,2</sub> = (β<sub>0</sub> + β<sub>3</sub>) + β<sub>2</sub> + β<sub>5</sub> </th>
     </tr>
 </table>
+
+### F-test for Interactions ###
+
+We can test if there is interaction by conducting F-test on the regression model without interaction against the regression model with interaction:  
+
+$$
+\begin{alignat*}{4}
+&& ~~~~H_0 :& \text{There is no interaction. .i.e. the reduced model} && \\
+&&     & Y_i = \beta_0 + \beta_1\tau_{i,2} + \beta_2\tau_{i,3} +\beta_3\alpha_{i,2} +\epsilon_i \\
+&&     & && \\
+&& \text{vs  } H_1 :& \text{There is interaction i.e. the full model} && \\
+&&     & Y_i = \beta_0 + \beta_1\tau_{i,2} + \beta_2\tau_{i,3} +\beta_3\alpha_{i,2} + \beta_4\tau_{i,2}\alpha_{i,2}  + \beta_5\tau_{i,3}\alpha_{i,2} +\epsilon_i &&  \\
+\end{alignat*}
+$$

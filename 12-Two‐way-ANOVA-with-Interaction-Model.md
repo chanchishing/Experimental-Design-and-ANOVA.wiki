@@ -44,23 +44,7 @@ $$
 \end{alignat*}
 $$
 
-
-Let's illustrate Two-way ANOVA as a Regression Model using an example.  Suppose we have one factor, $\tau$, with $3$ levels $\\{ 1,2,3\\}$ and another factor, $\alpha$ has $2$ levels $\\{ 1,2\\}$.  The regression form of this model is 
-
-$$
-\begin{alignat*}{4}
-&& Y_i &= \beta_0 + \beta_1\tau_{i,2} + \beta_2\tau_{i,3} +\beta_3\alpha_{i,2} + \epsilon_i && \\
-&&     &\text{Note} && \\
-&&     &\text{$\tau$ and $\alpha$ are indicator variables of the two factors} && \\
-&&     &\text{The second subscript of indicator variables is the respective level of the factor}  && \\
-&&     &\text{The second subscript start at 2 for similar reason of one-way ANOVA, where} && \\
-&&     &\text{index $1$ is reserve of the 'base' level of comparison and is omitted in the model}  && \\
-&&     &\text{to avoid singular (no inverse) Hat Matrix in looking of "Least Square" solutions of $\beta$'s} && \\
-&&     &\text{$\epsilon_{ijk}$ is the error term and it is idd normally distributed with a constant variance i.e. $\epsilon_{ijk} \overset{\text{iid}}\sim N(0,\sigma^2)$} && \\
-\end{alignat*}
-$$
-
-Interpretation of model parameters:
+Further on the above, the interpretation of the model parameters of our example is summarized in the below table:
 
 <table>
     <tr>
@@ -81,7 +65,7 @@ Interpretation of model parameters:
     <tr>
         <th class="header">α=Level 2</th>
         <th>μ<sub>1,2</sub> = (β<sub>0</sub> + β<sub>3</sub>)</th>
-        <th>μ<sub>2,2</sub> = (β<sub>0</sub> + β<sub>3</sub>) + β<sub>1</sub></th>
-        <th>μ<sub>3,2</sub> = (β<sub>0</sub> + β<sub>3</sub>) + β<sub>2</sub></th>
+        <th>μ<sub>2,2</sub> = (β<sub>0</sub> + β<sub>3</sub>) + β<sub>1</sub> + β<sub>4</sub> </th>
+        <th>μ<sub>3,2</sub> = (β<sub>0</sub> + β<sub>3</sub>) + β<sub>2</sub> + β<sub>5</sub> </th>
     </tr>
 </table>

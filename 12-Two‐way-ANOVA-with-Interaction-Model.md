@@ -72,7 +72,7 @@ Further on the above, the interpretation of the model parameters of our example 
 
 ### F-test for Interactions ###
 
-We can test if there is interaction by conducting F-test on the regression model without interaction against the regression model with interaction:  
+We can test if there is interaction by conducting [Partial F-test](https://github.com/chanchishing/Linear-Regression/wiki/03-Hypothesis-Tests-of-Least-Square-Parameter-and-Model#partial-f-test-for-regression-model) on the regression model without interaction against the regression model with interaction:  
 
 $$
 \begin{alignat*}{4}

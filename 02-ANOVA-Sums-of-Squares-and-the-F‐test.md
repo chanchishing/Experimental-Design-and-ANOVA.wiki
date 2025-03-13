@@ -27,6 +27,6 @@ $$
 \end{alignat*}
 $$ 
 
-If our sample have a $F$ value large enough to give a p-value smaller than our predefined significant level $\alpha$ (usually=$0.05$), we have significant statistical evidence to reject $H_0$ to accept $H_1$.
+If our sample have a $F$ value large enough to give a p-value smaller than our predefined significant level $\alpha$ (usually= $0.05$ ), we have significant statistical evidence to reject $H_0$ to accept $H_1$.
 
 **Note:** the ANOVA F-test only tell yes/no whether there is difference in group, it does not infer the magnitude of difference. A large $F$ or a small p-value does not imply a big (or small) difference in the mean and also does not indicate which group(s) is/are different from other group(s) in the study. 

@@ -1,7 +1,7 @@
-** Sampling Unit:  **
+**Sampling Unit:**
 Definition: The sampling unit is the individual entity or unit that is **selected during the sampling process from the population of interest**. It is the unit that is randomly sampled to be included in the study.
 
-** Experimental Unit: **
+*$Experimental Unit:**
 Definition: The experimental unit is the smallest entity or unit to which treatments (or experimental conditions) are **independently 
  assigned** in an experiment. It is the unit that is randomized to treatment groups, and the response is measured on or within these units.
 
@@ -13,7 +13,9 @@ Sampling Unit: The individual patients (because patients are randomly sampled fr
 Experimental Unit: The individual patients (because treatments are independently assigned to each patient).
 Relationship: In this case, the sampling units and experimental units are the same because the units sampled (patients) are the same units to which treatments are assigned.
 
-** Example 2: Agricultural Experiment **
+
+
+**Example 2: Agricultural Experiment**
 
 Study Description: A researcher is studying the effect of two fertilizers on crop yield. They randomly select 10 farms from a region. On each farm, they divide the land into 4 plots and randomly assign each plot to one of the two fertilizers (2 plots per fertilizer). Crop yield is measured for each plot.
 
@@ -22,3 +24,6 @@ Sampling Unit: The farms (because farms are randomly sampled from the population
 Experimental Unit: The plots (because treatments are independently assigned to individual plots within each farm).
 
 Relationship: In this case, the sampling units (farms) and experimental units (plots) are different because the units sampled are not the same as the units to which treatments are assigned.
+
+
+**<ins>underline text</ins>**

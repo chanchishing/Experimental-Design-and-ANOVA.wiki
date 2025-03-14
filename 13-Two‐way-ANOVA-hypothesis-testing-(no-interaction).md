@@ -20,7 +20,7 @@ $$
 \end{alignat*}
 $$
 
-Form previous lessons ,the contrast, $\gamma$, of this example will be:
+Form previous [lessons](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/07-Planned-Comparisions#example) ,the contrast, $\gamma$, of this example will be:
 
 $$
 \begin{alignat*}{4}

@@ -20,3 +20,18 @@ $$
 \end{alignat*}
 $$
 
+Form previous lessons ,the contrast, $\gamma$, of this example will be:
+
+$$
+\begin{alignat*}{4}
+&& \gamma &:= \mu_{2.} - \mu_{1.} && \\
+\end{alignat*}
+$$
+
+And the estimate of the contrast, $\widehat{\gamma}$ will be:
+
+$$
+\begin{alignat*}{4}
+&& \widehat{\gamma} &:= \overline{Y_{2.}} - \overline{Y_{1.}} && \\
+\end{alignat*}
+$$

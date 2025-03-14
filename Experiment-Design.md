@@ -45,7 +45,19 @@ In the Structural Equation Causation model, causation is understood through a se
     $W = R + Z$
     where $Z$ is a constant or a variable that represents other contributing factors.
 
+To establish causation between variables, three key conditions must be met: **empirical association**, **correct temporal relationship**, and **non-spuriousness**.  These conditions form the foundation for causal inference.
+
+### 1. **Empirical Association**  
+   - A statistically significant correlation or relationship between the independent variable (cause) and the dependent variable (effect) must be observed.  If studies show that people who smoke are more likely to develop lung cancer, an empirical association exists.  However, empirical association alone does not prove causation.  **Empirical association** ensures a measurable link.  
+
+### 2. **Correct Temporal Relationship**  
+   - The cause must precede the effect in time. Smoking (cause) must occur *before* lung cancer (effect) develops. **Temporal order** confirms the cause precedes the effect.   
+ 
+### 3. **Non-Spuriousness**  
+   - The relationship is not due to a **confounding variable** (a third factor influencing both).  The link between smoking and lung cancer persists even after controlling for confounders like air pollution or genetics.  **Non-spuriousness** validates the relationship as genuine, not an artifact of external factors.  
+
 <br>
+
 
 ## Experimental Design Terminology ##
 

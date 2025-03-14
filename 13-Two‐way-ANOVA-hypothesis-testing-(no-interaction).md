@@ -6,4 +6,8 @@ We can conduct [planned comparisons](https://github.com/chanchishing/Experimenta
 
 For Planned Comparison test for Two-way ANOVA being meaningful it also needed to satisfy the same [criteria of Planned Comparison test for One-way ANOVA](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/07-Planned-Comparisions#criteria-for-planned-comparisons-in-anova)
  
+### Example ####
+
+Suppose we want to test:
+
 

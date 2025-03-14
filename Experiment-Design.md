@@ -1,8 +1,11 @@
 ## Causation Models ##
 
+Illustrate the 3 models of Causality Model with the idea of "The rain caused the grass to become wet."  Each of these models provides a different perspective on understanding the causal relationship between rain and the wetness of the grass.
+
+
 ### 1. Probabilistic Model
 
-In the Probabilistic Model, causation is understood in terms of how the occurrence of one event (the cause) affects the probability of another event (the effect).
+In the Probabilistic Model, causation is understood in terms of how the occurrence of one event (the cause) affects the probability of another event (the effect).  This model focuses on how the occurrence of rain increases the probability of the grass being wet.
 
 - **Example**: "The rain caused the grass to become wet."
   
@@ -16,7 +19,7 @@ In the Probabilistic Model, causation is understood in terms of how the occurren
 
 ### 2. Counterfactual Model
 
-In the Counterfactual Model, causation is understood in terms of what would have happened if the cause had not occurred. This model focuses on hypothetical scenarios.
+In the Counterfactual Model, causation is understood in terms of what would have happened if the cause had not occurred. This model focuses on hypothetical scenarios.  This model focuses on what would have happened if it had not rained (i.e., the grass would not be wet).
 
 - **Example**: "The rain caused the grass to become wet."
   
@@ -28,7 +31,7 @@ In the Counterfactual Model, causation is understood in terms of what would have
 
 ### 3. Structural Equation Causation
 
-In the Structural Equation Causation model, causation is understood through a set of equations that describe how variables influence each other. This model is often used in systems where multiple variables interact.
+In the Structural Equation Causation model, causation is understood through a set of equations that describe how variables influence each other. This model is often used in systems where multiple variables interact.  This model focuses on the relationship between rain and the wetness of the grass using a functional equation.
 
 - **Example**: "The rain caused the grass to become wet."
   
@@ -41,15 +44,6 @@ In the Structural Equation Causation model, causation is understood through a se
     Here, $f()$ is a function that describes how the wetness of the grass $W$ depends on the amount of rain $R$ and other factors $Z$ (such as the type of grass, soil properties, etc.). For simplicity, we might assume:
     $W = R + Z$
     where $Z$ is a constant or a variable that represents other contributing factors.
-
-### Summary
-
-- **Probabilistic Model**: Focuses on how the occurrence of rain increases the probability of the grass being wet.
-- **Counterfactual Model**: Focuses on what would have happened if it had not rained (i.e., the grass would not be wet).
-- **Structural Equation Causation**: Describes the relationship between rain and the wetness of the grass using a functional equation.
-
-Each model provides a different perspective on understanding the causal relationship between rain and the wetness of the grass.
-
 
 <br>
 

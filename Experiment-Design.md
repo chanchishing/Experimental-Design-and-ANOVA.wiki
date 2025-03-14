@@ -22,3 +22,5 @@ Company X performs an  experiment to compare effects of 4 different advertising 
 **Experiment Unit**: The 4 social media platforms. It is because the social media platforms are the entities to which the treatments are applied. They're randomly assigned to those social media platforms. 
 
 **Sampling Unit**: The individual Internet users that are on those platforms are the sampling units.  It is because the Internet users are the entities on which we measure the response, namely whether they clicked on the ad or not. 
+
+**Replication**: There is no replication in this experiment, as there are 4 campaigns and we also have 4 experiment unit.  Each treatment is only tested on 1 experiment unit.

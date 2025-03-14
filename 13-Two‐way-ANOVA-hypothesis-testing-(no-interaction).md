@@ -33,5 +33,8 @@ And the estimate of the contrast, $\widehat{\gamma}$ will be:
 $$
 \begin{alignat*}{4}
 && \widehat{\gamma} &= \overline{Y_{2.}} - \overline{Y_{1.}} && \\
+&&     &\text{where} && \\
+&&     &\text{$\overline{Y_{2.}}$ is the sample mean of level $2$ of factor $1$} && \\
+&&     &\text{$\overline{Y_{2.}}$ is the sample mean of level $1$ of factor $1$} && \\
 \end{alignat*}
 $$

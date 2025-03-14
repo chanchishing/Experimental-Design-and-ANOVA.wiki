@@ -23,4 +23,4 @@ Company X performs an  experiment to compare effects of 4 different advertising 
 
 **Sampling Unit**: The individual Internet users that are on those platforms are the sampling units.  It is because the Internet users are the entities on which we measure the response, namely whether they clicked on the ad or not. 
 
-**Replication**: There is no replication in this experiment, as there are 4 campaigns and we also have 4 experiment unit.  Each treatment is only tested on 1 (not servral) experiment unit.
+**Replication**: There is no replication in this experiment, as there are 4 campaigns and we also have 4 experiment unit.  Each treatment is only tested on 1 (not several) experiment unit.

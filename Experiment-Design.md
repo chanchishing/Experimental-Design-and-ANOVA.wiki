@@ -8,7 +8,7 @@ In the Probabilistic Model, causation is understood in terms of how the occurren
   
   - **Interpretation**: If we observe that it rained, the probability that the grass is wet increases significantly compared to when it did not rain. We can express this relationship statistically.
   
-  - **Mathematical Representation**: The rain caused the grass to become wet if the below is true=>
+  - **Mathematical Representation**: The rain caused the grass to become wet, if the below is true=>
     
     $P(\text{Grass is wet} \mid \text{Rain}) > P(\text{Grass is wet})$
     
@@ -22,15 +22,9 @@ In the Counterfactual Model, causation is understood in terms of what would have
   
   - **Interpretation**: If it had not rained, the grass would not be wet. This model emphasizes the hypothetical scenario where the cause (rain) is absent.
   
-  - **Mathematical Representation**:
-    \[
-    \text{If it had not rained, then the grass would not be wet.}
-    \]
-    This can be formalized using counterfactual conditionals:
-    \[
-    \neg \text{Rain} \rightarrow \neg (\text{Grass is wet})
-    \]
-    This means that in the absence of rain, the grass would not be wet.
+  - **Mathematical Representation**:  The rain caused the grass to become wet, if the below is observed
+    
+    $\text{No Rain} \rightarrow \text{Grass is Not wet}$, meaning that in the absence of rain, the grass would not be wet.
 
 ### 3. Structural Equation Causation
 
@@ -39,18 +33,14 @@ In the Structural Equation Causation model, causation is understood through a se
 - **Example**: "The rain caused the grass to become wet."
   
   - **Interpretation**: We can describe the relationship between rain and the wetness of the grass using a structural equation. Let's denote:
-    - \( R \) as the amount of rain (cause)
-    - \( W \) as the wetness of the grass (effect)
+    - $R$ as the amount of rain (cause)
+    - $W$ as the wetness of the grass (effect)
   
   - **Mathematical Representation**:
-    \[
-    W = f(R, Z)
-    \]
-    Here, \( f \) is a function that describes how the wetness of the grass \( W \) depends on the amount of rain \( R \) and other factors \( Z \) (such as the type of grass, soil properties, etc.). For simplicity, we might assume:
-    \[
-    W = R + Z
-    \]
-    where \( Z \) is a constant or a variable that represents other contributing factors.
+    $W = f(R, Z)$
+    Here, $f()$ is a function that describes how the wetness of the grass $W$ depends on the amount of rain $R$ and other factors $Z$ (such as the type of grass, soil properties, etc.). For simplicity, we might assume:
+    $W = R + Z$
+    where $Z$ is a constant or a variable that represents other contributing factors.
 
 ### Summary
 
@@ -61,7 +51,9 @@ In the Structural Equation Causation model, causation is understood through a se
 Each model provides a different perspective on understanding the causal relationship between rain and the wetness of the grass.
 
 
+<br>
 
+## Experimental Design Terminology ##
 
 **Experimental Unit:**
 

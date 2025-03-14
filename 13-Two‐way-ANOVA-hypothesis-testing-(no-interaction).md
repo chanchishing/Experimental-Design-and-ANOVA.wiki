@@ -12,7 +12,7 @@ Suppose we want to test if there is any difference between the means of 2nd leve
 
 $$
 \begin{alignat*}{4}
-&& H_o &:= \mu_{2.} - \mu_{1.} && \\
+&& H_o &: \mu_{2.} - \mu_{1.} && \\
 &&     &\text{where} && \\
 &&     &\text{$\mu_{2.}$ is the mean of level $2$ of factor $1$ holding factor $2$ constant} && \\
 &&     &\text{$\mu_{1.}$ is the mean of level $1$ of factor $1$ holding factor $2$ constant} && \\
@@ -24,7 +24,7 @@ Form previous [lessons](https://github.com/chanchishing/Experimental-Design-and-
 
 $$
 \begin{alignat*}{4}
-&& \gamma &:= \mu_{2.} - \mu_{1.} && \\
+&& \gamma &= \mu_{2.} - \mu_{1.} && \\
 \end{alignat*}
 $$
 
@@ -32,6 +32,6 @@ And the estimate of the contrast, $\widehat{\gamma}$ will be:
 
 $$
 \begin{alignat*}{4}
-&& \widehat{\gamma} &:= \overline{Y_{2.}} - \overline{Y_{1.}} && \\
+&& \widehat{\gamma} &= \overline{Y_{2.}} - \overline{Y_{1.}} && \\
 \end{alignat*}
 $$

@@ -8,6 +8,15 @@ For Planned Comparison test for Two-way ANOVA being meaningful it also needed to
  
 ### Example ####
 
-Suppose we want to test:
+Suppose we want to test if there is any difference between the means of 2nd level and 1st level of the 1st factor holding the 2nd factor constant :
 
+$$
+\begin{alignat*}{4}
+&& H_o &:= \mu_{2.} - \mu_{1.} && \\
+&&     &\text{where} && \\
+&&     &\text{$\mu_{2.}$ is the mean of level $2$ of factor $1$ holding factor $2$ constant} && \\
+&&     &\text{$\mu_{1.}$ is the mean of level $1$ of factor $1$ holding factor $2$ constant} && \\
+&&     &\text{note the $.$ in $\mu_{2.}$ and $\mu_{1.}$ reminding us the factor $2$ is holding constant} && \\
+\end{alignat*}
+$$
 

@@ -39,7 +39,7 @@ $$
 \end{alignat*}
 $$
 
-The distriution of $\widehat{\gamma}$ is:
+The distribution of $\widehat{\gamma}$ is:
 
 $$
 \begin{alignat*}{4}
@@ -55,4 +55,8 @@ $$
 && \widehat{\gamma} & \overset{H_0}{\sim}~t_{n-J}(\gamma,\widehat{\sigma^2_\gamma}) && \\
 \end{alignat*}
 $$
+
+There is ```R``` functions conveniently help to do this kind of t-test without the need to do code all the 'boilerplate' coding.
+
+  
 

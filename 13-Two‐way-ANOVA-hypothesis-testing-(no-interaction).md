@@ -47,7 +47,7 @@ $$
 \end{alignat*}
 $$
 
-Since we don't know $\sigma_\gamma^2$, we estimate it by $\overhat{\sigma_\gamma^2}$, then we will have a t-drisribution:
+Since we don't know $\sigma_\gamma^2$, we estimate it by $\widehat{\sigma_\gamma^2}$, then we will have a t-drisribution:
 
 $$
 \begin{alignat*}{4}

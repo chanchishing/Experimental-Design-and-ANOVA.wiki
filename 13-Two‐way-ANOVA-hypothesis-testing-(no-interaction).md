@@ -56,7 +56,7 @@ $$
 \end{alignat*}
 $$
 
-There is ```R``` functions conveniently help to do this kind of t-test without the need to do code all the 'boilerplate' coding.
+There is ```R``` functions conveniently help to do this kind of t-test without the need to do code all the 'boilerplate' code of finding sample means and variance from scratch.
 
   
 

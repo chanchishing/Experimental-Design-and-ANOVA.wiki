@@ -62,15 +62,16 @@ There is ```R``` functions conveniently help to do this kind of t-test without t
 library(lsmeans)
 
 
-# we fitted a two-way ANOVA model with treatment and cycle as the factors and stored the linear model in twoway
-# we want to do a PALNNED Test for a pair of treatment level to see if they are different
+# We fitted a two-way ANOVA model with treatment and cycle as the factors and stored the
+# linear model in twoway
+# We want to do a PALNNED Test for a pair of treatment level to see if they are different
 twoway = lm(score~treatment+cycle,df=example)  
 
 # Do the pairwise t-test holding the cycle factor constant, 
 #  - pairs() will output all the pairwise t-test for levels of treatment,
 #  - Note the adjust parameter is set to none, NO FAMIYWISE ADJUSTMENT IS MADE HERE
-#    we can ONLY make reference to the p-value for the pair of treatment level we want to do test
-#    p-value output of other pairs SHOULD BE IGNORED
+#    we can ONLY make reference to the p-value for the pair of treatment level we want to
+#    do test, p-value output of other pairs SHOULD BE IGNORED
 pairs(lsmeans(twoway),cycle),adjust=none)
 
 # If we want to do Post-hoc comparison, we can make use of the adjust parameter of pairs()

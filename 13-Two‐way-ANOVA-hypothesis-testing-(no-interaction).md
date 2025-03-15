@@ -38,3 +38,21 @@ $$
 &&     &\text{$\overline{Y_{2.}}$ is the sample mean of level $1$ of factor $1$} && \\
 \end{alignat*}
 $$
+
+The distriution of $\widehat{\gamma}$ is:
+
+$$
+\begin{alignat*}{4}
+&& \widehat{\gamma} & \overset{H_0}{\sim}~N(\mu_\gamma=\gamma,\sigma_\gamma^2) && \\
+\end{alignat*}
+$$
+
+Since we don't know $\sigma_\gamma^2$, we estimate it by $\overhat{\sigma_\gamma^2}$, then we will have a t-drisribution:
+
+$$
+\begin{alignat*}{4}
+&& \widehat{\gamma} & \overset{H_0}{\sim}~N(\mu_\gamma=\gamma,\sigma_\gamma^2) && \\
+\end{alignat*}
+$$
+
+

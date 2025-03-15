@@ -74,7 +74,9 @@ twoway = lm(score~treatment+cycle,df=example)
 pairs(lsmeans(twoway),cycle),adjust=none)
 
 # If we want to do Post-hoc comparison, we can make use of the adjust parameter of pairs()
-# For the example below, the adjust parameter set set to bonferroni, meaning the p-value output is adjusted using the Bonferroni method
-# We can use the p-value output to compare difference of among all the treatment levels as it has been adjusted
+# For the example below, the adjust parameter set set to bonferroni, meaning the p-value
+# output is adjusted using the Bonferroni method
+# We can use the p-value output to compare difference of among all the treatment levels as
+# it has been adjusted
 pairs(lsmeans(twoway),cycle),adjust=bonferroni)
 ```

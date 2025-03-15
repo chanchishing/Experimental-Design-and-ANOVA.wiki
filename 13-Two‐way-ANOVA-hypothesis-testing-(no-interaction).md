@@ -52,7 +52,7 @@ Since we don't know $\sigma_\gamma^2$, we estimate it by $\widehat{\sigma_\gamma
 $$
 \begin{alignat*}{4}
 && \widehat{\gamma} & \overset{H_0}{\sim}~N(\mu_\gamma=\gamma,\sigma_\gamma^2) && \\
+&& \widehat{\gamma} & \overset{H_0}{\sim}~t_{n-J}(\gamma,\widehat{\sigma^2_\gamma}) && \\
 \end{alignat*}
 $$
-
 

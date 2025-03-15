@@ -58,5 +58,5 @@ $$
 
 There is ```R``` functions conveniently help to do this kind of t-test without the need to do code all the 'boilerplate' code of finding sample means and variance from scratch.  Below is an examplue using the ```emmeans``` package, (formerly ```lmmeans```) 
 
-  
-
+```  
+```

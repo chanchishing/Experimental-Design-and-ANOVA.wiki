@@ -56,7 +56,16 @@ $$
 \end{alignat*}
 $$
 
-There is ```R``` functions conveniently help to do this kind of t-test without the need to do code all the 'boilerplate' code of finding sample means and variance from scratch.  Below is an examplue using the ```emmeans``` package, (formerly ```lmmeans```) 
+There is ```R``` functions conveniently help to do this kind of t-test without the need to do code all the 'boilerplate' code of finding sample means and variance from scratch.  Below is an examplue using the ```lsmeans``` package (note ```lsmeans``` is replaced by ```emmeans``` but it works in similar manner) 
 
-```  
+```
+library(lsmeans)
+
+# we fitted a two-way ANOVA model with treat and cycle as the factors and stored in twoway
+twoway = lm(score~treatment+cycle,df=example)  
+
+# do the pairwise t-test holding the cycle factor constant, note there is adjust is set to none
+pairs(lsmeans(twoway),cycle),adjust=none)
+
+
 ```

@@ -69,12 +69,12 @@ twoway = lm(score~treatment+cycle,df=example)
 # Do the pairwise t-test holding the cycle factor constant, 
 #  - pairs() will output all the pairwise t-test for levels of treatment,
 #  - Note the adjust parameter is set to none, NO FAMIYWISE ADJUSTMENT IS MADE HERE
-#    we can ONLY take the p-value from the pair of treatment level we want to do the t-test
-#    p-value output pair should be ignored
+#    we can ONLY make reference to the p-value for the pair of treatment level we want to do test
+#    p-value output of other pairs SHOULD BE IGNORED
 pairs(lsmeans(twoway),cycle),adjust=none)
 
 # If we want to do Post-hoc comparison, we can make use of the adjust parameter of pairs()
-# for example below, the adjustment parameter to use bonferroni, the p-value output is adjusted using the Bonferroni method
-# It is safe to use the p-value output to compare difference of among all the treatment levels
+# For the example below, the adjust parameter set set to bonferroni, meaning the p-value output is adjusted using the Bonferroni method
+# We can use the p-value output to compare difference of among all the treatment levels as it has been adjusted
 pairs(lsmeans(twoway),cycle),adjust=bonferroni)
 ```

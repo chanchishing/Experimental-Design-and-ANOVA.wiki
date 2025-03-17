@@ -1,0 +1,9 @@
+
+### Randomized Experiment ###
+
+In a **Randomized Experiment**, experiment units are assigned to and experimental group by a chance process (e.g. by assigning a Bernoulli random number to each unit).  Randomization minimize any potential biases or judgement, there are serval variations of randomized experimental designs.  
+
+
+### Completely Randomized Design (CRD) ###
+
+In a **Completely Randomized Design (CRD)**, treatment levels are assigned to  experimental units so that each experimental unit had the same chance of receiving any treatment.

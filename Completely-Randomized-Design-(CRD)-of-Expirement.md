@@ -10,3 +10,6 @@ In a **Completely Randomized Design (CRD)**, treatment levels are assigned to  e
 
 - A CRD analyzed by an ANOVA model allow us to establish whether there's an empirical association that exists between the predictor variables and the response.  The ANOVA model analyzes using statistical techniques can help us understand whether that the association actually exists in the population.
 
+-  The CRD helps us justify and understand that second assumption of correct temporal relationship.  We given the treatment first, that comes first in time and then we can measure the response to see if we have the correct temporal relationship. 
+
+

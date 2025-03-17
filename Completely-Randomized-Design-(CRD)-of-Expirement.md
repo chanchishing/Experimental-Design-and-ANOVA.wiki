@@ -6,4 +6,5 @@ In a **Randomized Experiment**, experiment units are assigned to and experimenta
 
 ### Completely Randomized Design (CRD) ###
 
-In a **Completely Randomized Design (CRD)**, treatment levels are assigned to  experimental units so that each experimental unit had the same chance of receiving any treatment.
+In a **Completely Randomized Design (CRD)**, treatment levels are assigned to  experimental units so that each experimental unit had the same chance of receiving any treatment.  CRD helps justify the assumption of Conditions for Establishing Causation.
+

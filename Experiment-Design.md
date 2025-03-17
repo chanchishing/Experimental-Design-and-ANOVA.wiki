@@ -45,6 +45,9 @@ In the Structural Equation Causation model, causation is understood through a se
     $W = R + Z$
     where $Z$ is a constant or a variable that represents other contributing factors.
 
+
+## Conditions for Establishing Causation ##
+
 To establish causation between variables, three key conditions must be met: **empirical association**, **correct temporal relationship**, and **non-spuriousness**.  These conditions form the foundation for causal inference.
 
 ### 1. **Empirical Association**  

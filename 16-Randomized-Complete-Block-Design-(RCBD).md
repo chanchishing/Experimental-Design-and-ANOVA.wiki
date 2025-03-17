@@ -4,15 +4,15 @@ The key feature to a **Randomized Complete Block Design (RCBD)** is the notion o
 
 In a RCBD, units are first divided into homogeneous blocks before they are randomly assigned to a treatment group.
 
-In Design of Experiment, the general rule to decide Block or Randomize is, "Block what you can control; Randomize what you cannot".  The below table illustrate this general rule
+In Design of Experiment, the general rule to decide Block or Randomize is, "Block what you can control; Randomize what you cannot".  The below table illustrate this idea.
 
 |  Nuisance Variable  |   Known | Unknown |
 |---------------------|---------|---------|
 | Controllable        | Block Design |  - |
 | Uncontrollable      | ANCOVA       | Completely Randomized Design|
 
-- Controllable here means the experimenter is able to control how the Nuissance Variabe assign to experiment units and measure it; 
+- Controllable here means the experimenter is able to measure and assign different levels of  the Nuissance Variabe to experiment units; 
 
-- Uncontrollable means the experimenter is unable to assign the Nuisance Variable to experiment units but just able to measure its effect, so he cannot do blocking in the experiment.  
+- Uncontrollable means the experimenter is unable to assign the Nuisance Variable to experiment units but just able to measure its level, so it is impossible to do Blocking in the experiment.  
 
-- Unknown Nuisance Variable means the experimenter does not know if there exists Nusiance viraiable or not, so the only option is to use Completely Radomized Design.
+- Unknown Nuisance Variable means the experimenter does not know if there exists Nusiance viraiable or not, so the only option is to use Completely Radomized Design CRD.

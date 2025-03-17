@@ -12,4 +12,4 @@ In a **Completely Randomized Design (CRD)**, treatment levels are assigned to  e
 
 -  The CRD helps us justify and understand that second assumption of correct temporal relationship.  We given the treatment first, that comes first in time and then we can measure the response to see if we have the correct temporal relationship. 
 
-- Randomization helps us justify the non-spuriousness assumption.
+- Randomization helps us justify the non-spuriousness assumption.  Randomization avoid treatment being assigned to experiment unit in a systematic way (e.g. assign treatment by age group), this avoid the argument that the difference in measured response is the effect of the system of assignment (age) instead of the treatment being tested.

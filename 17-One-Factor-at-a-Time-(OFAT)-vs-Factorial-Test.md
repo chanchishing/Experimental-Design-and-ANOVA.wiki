@@ -3,9 +3,9 @@
 For each factor to study, **vary one factor at a time, hold other factors fixed**.
 
 OFAT is less desirable due to:
-- Often require more resources, 
-- Less precise
-- Cannot detect or estimate interactions
+- Often require more resources (e.g time)
+- Less precise (for example compare with Factorial Design as OFAT can only vary one factor)
+- Cannot detect or estimate interactions, since only one factor is vary
 
 ### Factorial Design ###
 

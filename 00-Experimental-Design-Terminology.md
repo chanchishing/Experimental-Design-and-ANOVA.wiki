@@ -27,6 +27,8 @@ In experimental design, the term **"treatment"** refers to a specific condition,
 - Treatment is the factor or condition that is intentionally changed or applied to one group (the treatment group) while being withheld or altered for another group (e.g., the control group).
 - Treatment is the core aspect of experimentation that allows researchers to investigate cause-and-effect relationships.
 - A study may test **one treatment** (e.g., administering a single drug) or **multiple treatments** (e.g., testing different doses of a drug or comparing two different therapies).
+- Two treatments (factors) are **crossed** if every level of a factor occurs within every level of the other treatment (factor)
+- A treatments (factor) is **nested** with another factor when each level of the 1st factor occurs only within 1 level of the 2nd treatment (factor)
 - Treatments allow researchers to compare different conditions (e.g., treatment vs. no treatment, or one treatment vs. another treatment).
 
 **Example:**

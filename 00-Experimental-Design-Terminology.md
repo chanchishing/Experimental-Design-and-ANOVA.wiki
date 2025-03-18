@@ -105,3 +105,10 @@ In experimental design, **replication** refers to **repeating the experiment or 
 - **Replication**: Refers to conducting the experiment or treatment multiple times, either within the same study or in different studies, to confirm the results.
 - **Repetition**: Refers to repeating the same measurement or procedure on the same experimental unit (e.g., measuring a plant’s height multiple times).
 
+<br>
+
+---
+
+### **Fixed effects vs Random Effects
+
+In this course (wiki) when discussing experiment treatments, it is assumed that the level of treatment are fixed (fixed effects), there are study that the possible level of treatment are unknown or cannot be fixed (Random effects).  Statistical models to analyse experiment with Random Effects are not included in this course.  

@@ -79,7 +79,7 @@ Imagine a clinical trial testing a new drug:
 
 ---
 
-## Replication in Experimental Design##
+## Replication in Experimental Design ##
 
 In experimental design, **replication** refers to **repeating the experiment or the treatment on multiple subjects or experimental units** to ensure that the results are reliable, consistent, and not due to random chance. It involves applying the same treatment or procedure multiple times, either within the same study or in independent studies.
 

@@ -109,6 +109,6 @@ In experimental design, **replication** refers to **repeating the experiment or 
 
 ---
 
-### **Fixed effects vs Random Effects
+### **Fixed effects vs Random Effects**
 
 In this course (wiki) when discussing experiment treatments, it is assumed that the level of treatment are fixed (fixed effects), there are study that the possible level of treatment are unknown or cannot be fixed (Random effects).  Statistical models to analyse experiment with Random Effects are not included in this course.  

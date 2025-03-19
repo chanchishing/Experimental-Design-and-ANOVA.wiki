@@ -19,5 +19,5 @@ In Design of Experiment, the general rule to decide Block or Randomize is, "Bloc
 
 ### Model Randomized Complete Block Design ###
 
-We can model a RCBD with 1 treatment factor and 1 blocking factor using 2-Way ANOVA model.  Let $\tau$ be a treatment factor with $J$ levels and $\alpha$ be a blocking factor with $K$ levels.  
+We can model a RCBD with 1 treatment factor and 1 blocking factor using 2-Way ANOVA model.  Let $\tau$ be the treatment factor with $J$ levels and $\alpha$ be the block factor with $K$ levels.  
 

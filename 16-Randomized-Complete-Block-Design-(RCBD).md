@@ -32,3 +32,18 @@ $$
 \end{alignat*}
 $$
 
+### Hypothesis test of Randomized Complete Block Design ###
+
+With the RCBD model above we can test a RCBD the followings:
+
+1. Neither the blocking factor nor the treatment factor is statistically significant:
+
+$$
+\begin{alignat*}{4}
+&& H_0 &: Y_{ijk} = \mu + \epsilon_{ijk} && \text{both $\tau$ (treatment effect) and $\alpha$ (block effect) has no effect on $Y$} \\
+&& vs  & && \\
+&& H_1 &: Y_{ijk} = \mu + \alpha_k+\epsilon_{ijk} && \text{only $\alpha$ (block effect) has effect on $Y$} \\
+\end{alignat*}
+$$
+
+2. The treatment factor is statisticaly significant given the blocking factor:

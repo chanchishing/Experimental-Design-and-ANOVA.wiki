@@ -46,12 +46,12 @@ $$
 \end{alignat*}
 $$
 
-2. The treatment factor is statisticaly significant given the blocking factor:
+2. The treatment factor is statistically significant given the blocking factor:
 
 $$
 \begin{alignat*}{4}
-&& H_0 :& Y_{ijk} = \mu + \alpha_k+\epsilon_{ijk} && \text{only $\alpha$ (block factor) has effect on $Y$} \\
+&& H_0 :& Y_{ijk} = \mu + \alpha_k+\epsilon_{ijk} && \text{$\alpha$'s (block factor) effect on $Y$} \\
 && vs& && \\
-&& H_1 :& Y_{ijk} = \mu + \tau_j+ \alpha_k+\epsilon_{ijk} &&  \\
+&& H_1 :& Y_{ijk} = \mu + \tau_j+ \alpha_k+\epsilon_{ijk} && \text{$\tau$ (treatment factor) has effect with $\alpha$ (block factor) on $Y$}  \\
 \end{alignat*}
 $$

@@ -55,3 +55,7 @@ $$
 && H_1 :& Y_{ijk} = \mu + \tau_j+ \alpha_k+\epsilon_{ijk} && \text{$\tau$ (treatment factor) has effect with $\alpha$ (block factor) on $Y$}  \\
 \end{alignat*}
 $$
+
+| |df|Sum of Squares|MSE|F Stat|p-value|
+|-|--|--------------|---|------|-------|
+|Block| $K-1$| $SS_{block}$| $\dfrac{SS_{block}}{(K-1)}$ | $\dfrac{MS_{block}}{MSE}$|p-value for F-test on blocks|

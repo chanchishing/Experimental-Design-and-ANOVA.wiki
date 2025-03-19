@@ -59,3 +59,6 @@ $$
 | |df|Sum of Squares|MSE|F Stat|p-value|
 |-|--|--------------|---|------|-------|
 |Block| $K-1$| $SS_{block}$| $\dfrac{SS_{block}}{(K-1)}$ | $\dfrac{MS_{block}}{MSE}$|p-value for F-test on blocks|
+|Treatment| $J-1$| $SS_{treat}$| $\dfrac{SS_{treat}}{(K-1)}$ | $\dfrac{MS_{treat}}{MSE}$|p-value for F-test on treatment|
+|Residuals| $(K-1)(J-1)$| $SS_{resid}$| $\dfrac{SS_{resid}}{(K-1)(J-1)}$ | | |
+|Total| $(JK-1)$| $SS_{total}$| | | |

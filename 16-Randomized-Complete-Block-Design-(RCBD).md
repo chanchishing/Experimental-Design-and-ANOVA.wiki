@@ -16,3 +16,8 @@ In Design of Experiment, the general rule to decide Block or Randomize is, "Bloc
 - Uncontrollable means the experimenter is unable to assign the Nuisance Variable to experiment units but just able to measure its level, so it is impossible to do Blocking in the experiment.  
 
 - Unknown Nuisance Variable means the experimenter does not know if there exists Nusiance viraiable or not, so the only option is to use Completely Radomized Design CRD.
+
+### Model Randomized Complete Block Design ###
+
+We can model a RCBD with 1 treatment factor and 1 blocking factor using 2-Way ANOVA model.  Let $\tau$ be a treatment factor with $J$ levels and $\alpha$ be a blocking factor with $K$ levels.  
+

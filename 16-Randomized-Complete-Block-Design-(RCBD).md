@@ -36,7 +36,7 @@ $$
 
 With the RCBD model above we can test a RCBD the followings:
 
-1. Neither the blocking factor nor the treatment factor is statistically significant:
+1. Neither the blocking factor nor the treatment factor is statistically significant using F-test to compare the regression model of $H_0$ and $H_1$ below:
 
 $$
 \begin{alignat*}{4}
@@ -46,7 +46,7 @@ $$
 \end{alignat*}
 $$
 
-2. The treatment factor is statistically significant given the blocking factor:
+2. The treatment factor is statistically significant given the blocking factor using F-test  to compare the regression model of $H_0$ and $H_1$ below:
 
 $$
 \begin{alignat*}{4}

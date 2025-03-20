@@ -58,8 +58,8 @@ $$
 
 |ANOVA Table |df|Sum of Squares|MS (Mean Square)|F Stat|p-value|
 |-|--|--------------|---|------|-------|
-|Block| $K-1$| $SS_{block}$| $\dfrac{SS_{block}}{(K-1)}$ | $\dfrac{MS_{block}}{MSE}$|p-value for F-test on blocks|
-|Treatment| $J-1$| $SS_{treat}$| $\dfrac{SS_{treat}}{(J-1)}$ | $\dfrac{MS_{treat}}{MSE}$|p-value for F-test on treatment|
+|Block| $K-1$| $SS_{block}$| $MS_{block}=\dfrac{SS_{block}}{(K-1)}$ | $\dfrac{MS_{block}}{MSE}$|p-value for F-test on blocks|
+|Treatment| $J-1$| $SS_{treat}$| $MS_{treat}=\dfrac{SS_{treat}}{(J-1)}$ | $\dfrac{MS_{treat}}{MSE}$|p-value for F-test on treatment|
 |Residuals| $(K-1)(J-1)$| $SS_{resid}$| $MSE=\dfrac{SS_{resid}}{(K-1)(J-1)}$ | | |
 |Total| $(JK-1)$| $SS_{total}$| | | |
 

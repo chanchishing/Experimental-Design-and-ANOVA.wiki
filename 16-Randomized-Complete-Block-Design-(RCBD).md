@@ -69,7 +69,7 @@ $SS_{treat}$ is the Sum of squares due to treatments (different levels of the fa
 
 $SS_{block}$ is the Sum of squares due to blocks (variability between blocks)
 
-$SS_{R}$ is the Residual sum of squares (variation within the treatments and blocks not explained by the treatments or blocks)
+$SS_{resid}$ is the Residual sum of squares (variation within the treatments and blocks not explained by the treatments or blocks)
 
 $$
 \begin{alignat*}{4}

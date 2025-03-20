@@ -65,9 +65,9 @@ $$
 
 Also note that 
 
-$SS_{treat}$ is the Sum of squares due to treatments (different levels of the factor being studied)
-
 $SS_{block}$ is the Sum of squares due to blocks (variability between blocks)
+
+$SS_{treat}$ is the Sum of squares due to treatments (different levels of the factor being studied)
 
 $SS_{resid}$ is the Residual sum of squares (variation within the treatments and blocks not explained by the treatments or blocks)
 

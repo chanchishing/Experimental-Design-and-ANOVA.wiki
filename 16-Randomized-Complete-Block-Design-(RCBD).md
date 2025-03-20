@@ -62,3 +62,11 @@ $$
 |Treatment| $J-1$| $SS_{treat}$| $\dfrac{SS_{treat}}{(J-1)}$ | $\dfrac{MS_{treat}}{MSE}$|p-value for F-test on treatment|
 |Residuals| $(K-1)(J-1)$| $SS_{resid}$| $\dfrac{SS_{resid}}{(K-1)(J-1)}$ | | |
 |Total| $(JK-1)$| $SS_{total}$| | | |
+
+Also note that 
+
+$$
+\begin{alignat*}{4}
+&& SS_{Total} :&= SS_{block} + SS_{treat} + SS_{resid}&&  \\
+\end{alignat*}
+$$

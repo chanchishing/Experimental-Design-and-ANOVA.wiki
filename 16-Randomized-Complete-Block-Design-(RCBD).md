@@ -74,5 +74,12 @@ $SS_{resid}$ is the Residual sum of squares (variation within the treatments and
 $$
 \begin{alignat*}{4}
 && SS_{Total} &= SS_{block} + SS_{treat} + SS_{resid}&&  \\
+&& &\text{where} &&  \\
+&& & \text{- $SS_{block}$ is the Sum of squares due to blocks (variability between blocks)} &&  \\
+&& & \text{- $SS_{treat}$ is the Sum of squares due to treatments (different levels of the factor being studied)} &&  \\
+&& & \text{- $SS_{resid}$ is the Residual sum of squares (variation within the treatments and blocks not explained by the treatments or blocks)} &&  \\
 \end{alignat*}
 $$
+
+
+The ratio MS_block/MSE follows an F-distribution because, under the null hypothesis of no block effects and the assumptions of ANOVA, both the numerator and denominator are independent estimates of the same population variance, scaled by chi-square distributions. The F-test then assesses whether the observed ratio is significantly larger than what would be expected by chance if the null hypothesis were true. If the F-statistic is large, it suggests that the block effects are real and not just due to random variation.

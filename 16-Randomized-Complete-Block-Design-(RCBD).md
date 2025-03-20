@@ -65,19 +65,14 @@ $$
 
 Also note that 
 
-$SS_{block}$ is the Sum of squares due to blocks (variability between blocks)
-
-$SS_{treat}$ is the Sum of squares due to treatments (different levels of the factor being studied)
-
-$SS_{resid}$ is the Residual sum of squares (variation within the treatments and blocks not explained by the treatments or blocks)
-
 $$
 \begin{alignat*}{4}
 && SS_{Total} &= SS_{block} + SS_{treat} + SS_{resid}&&  \\
 && &\text{where} &&  \\
 && & \text{- $SS_{block}$ is the Sum of squares due to blocks (variability between blocks)} &&  \\
 && & \text{- $SS_{treat}$ is the Sum of squares due to treatments (different levels of the factor being studied)} &&  \\
-&& & \text{- $SS_{resid}$ is the Residual sum of squares (variation within the treatments and blocks not explained by the treatments or blocks)} &&  \\
+&& & \text{- $SS_{resid}$ is the Residual sum of squares (variation within the treatments and blocks not explained} && \\
+&& & \text{by the treatments or blocks)} &&  \\
 \end{alignat*}
 $$
 

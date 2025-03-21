@@ -8,6 +8,8 @@ The core idea behind Randomized Complete Block Design (RCBD) are:
 
 3.  **One Experiment Unit is assigned to one treatment-block pair:** The core assumption and design principle is that you have one experimental unit for each unique combination of a block and a treatment.  This allows you to isolate the treatment effect by controlling for the block effect. The ANOVA table is created with this assumption.
 
+Note: Because there's only one observation per block-treatment combination, any variation within that combination is indistinguishable from random error. The interaction effect is completely confounded with the error term. We cannot separate the true interaction effect from random noise. Mathematically, the interaction effect and the error term become the same thing in the calculations.
+
 The key feature to a **Randomized Complete Block Design (RCBD)** is the notion of blocking. Blocking is a technique used to indicate other factors in our experiment, which contribute to undesirable variation and sometime blocking variables are called **nuisance variables**, and blocking techniques can be used in experimental designs to control sources of variation. 
 
 In a RCBD, units are first divided into homogeneous blocks before they are randomly assigned to a treatment group.

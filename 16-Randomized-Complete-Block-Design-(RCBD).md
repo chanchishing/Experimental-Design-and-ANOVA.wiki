@@ -25,7 +25,7 @@ In Design of Experiment, the general rule to decide Block or Randomize is, "Bloc
 
 - Unknown Nuisance Variable means the experimenter does not know if there exists Nusiance viraiable or not, so the only option is to use Completely Radomized Design CRD.
 
-### Model Randomized Complete Block Design ###
+### Model of Randomized Complete Block Design ###
 
 We can model a RCBD with 1 treatment factor and 1 blocking factor using 2-Way ANOVA model.  Let $\tau$ be the treatment factor with $J$ levels and $\alpha$ be the block factor with $K$ levels. Randomization is within the blocks. 
 

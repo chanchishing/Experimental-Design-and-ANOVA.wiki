@@ -56,6 +56,8 @@ $$
 \end{alignat*}
 $$
 
+The below ANOVA Table summarizes the partitioning of the total variance of a RCBD.
+
 |ANOVA Table |df|Sum of Squares|MS (Mean Square)|F Stat|p-value|
 |-|--|--------------|---|------|-------|
 |Block| $K-1$| $SS_{block}$| $MS_{block}=\dfrac{SS_{block}}{(K-1)}$ | $\dfrac{MS_{block}}{MSE}$|p-value for F-test on blocks|

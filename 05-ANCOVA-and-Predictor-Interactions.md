@@ -1,5 +1,5 @@
 ## ANCOVA ##
-ANCOVA (Analysis of Covariance) blends ANOVA and regression. It's used to compare means of a dependent variable across different groups (categorical independent variable/factor) while statistically controlling for the influence of one or more continuous variables (covariates). This control helps to reduce error variance and increase the power of the test for group differences.
+ANCOVA (Analysis of Covariance) blends ANOVA and regression. It's used to compare means of a dependent variable across different groups (categorical independent variable/factor) while statistically controlling for the influence of one or more continuous variables (covariates). This control helps to reduce error variance and increase the power of the test for group differences.  Please note covariates sometimes arev refer as explanatory variables and predictors.
 
 ### Basic ANCOVA (No Interaction) ###
 

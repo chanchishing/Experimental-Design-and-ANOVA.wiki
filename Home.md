@@ -28,8 +28,7 @@ Welcome to the Experimental-Design-and-ANOVA wiki!
 
 [14 Experiment Design Basic](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/14-Experiment-Design-Basic)
 
-https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/15-Completely-Randomized-Design-(CRD)-of-Expirement
-
+[15 Completely Randomized Design (CRD) of Expirement](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/15-Completely-Randomized-Design-(CRD)-of-Expirement)
 
 [16 Randomized Complete Block Design (RCBD)](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/16-Randomized-Complete-Block-Design-(RCBD))
 

@@ -29,3 +29,6 @@ Welcome to the Experimental-Design-and-ANOVA wiki!
 [14 Experiment Design Basic](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/14-Experiment-Design-Basic)
 
 https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/15-Completely-Randomized-Design-(CRD)-of-Expirement
+
+
+https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/02-ANOVA-Sums-of-Squares-and-the-F%E2%80%90test#:~:text=17%20One%20Factor%20at%20a%20Time%20(OFAT)%20vs%20Factorial%20Test

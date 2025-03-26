@@ -32,3 +32,4 @@ Welcome to the Experimental-Design-and-ANOVA wiki!
 
 [16 Randomized Complete Block Design (RCBD)](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/16-Randomized-Complete-Block-Design-(RCBD))
 
+[17 One Factor at a Time (OFAT) vs Factorial Test](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/17-One-Factor-at-a-Time-(OFAT)-vs-Factorial-Test)

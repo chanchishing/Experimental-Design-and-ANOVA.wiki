@@ -1,6 +1,7 @@
 Welcome to the Experimental-Design-and-ANOVA wiki!
 
-[mental Design Terminology](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/00-Experimental-Design-Terminology)
+[00 Experimental Design Terminology](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/00-Experimental-Design-Terminology)
+
 [01 ANOVA Sum of Squares](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/01-ANOVA-Sum-of-Squares)
 
 [02 ANOVA Sums of Squares and the F‐test](https://github.com/chanchishing/Experimental-Design-and-ANOVA/wiki/02-ANOVA-Sums-of-Squares-and-the-F%E2%80%90test)

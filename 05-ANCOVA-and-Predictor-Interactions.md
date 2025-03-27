@@ -48,7 +48,7 @@ $$
 \end{alignat*}
 $$
 
-Note If $z_i=1$, (treatment at base level):
+Note If $z_i=1$, (treatment at level 1):
 
 $$
 \begin{alignat*}{4}

@@ -57,8 +57,11 @@ $$
 \end{alignat*}
 $$
 
-If we blot the regression line of $z_i=0$ and $z_i=1$ respectively they will have a different intercept and slope.
+If we plot the regression line of $z_i=0$ and $z_i=1$ respectively, they will have a different intercept and slope.
 
+#### Significance of Interaction Term in ANCOVA ####
+
+To determine the if interaction term is needed to added to an ANCOVA model, we can perform a partial F-test on the simpler model of ANCOVA w/o interaction against the more complex ANCOVA with Interaction model.  If there is a large F-statistics and smaller p-value of the F-test, we can conclude the more complicated ANCOVA with Interaction model is needed.
 
 
 

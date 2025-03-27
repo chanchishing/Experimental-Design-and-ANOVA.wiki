@@ -52,9 +52,13 @@ Note If $z_i=1$, (treatment at level 1):
 
 $$
 \begin{alignat*}{4}
-&&y_i &= \beta_0 + \beta_1 + \beta_3 x_{i} + \epsilon_i && \\
+&&y_i &= \beta_0 + \beta_1 + \beta_3 x_{i} + \beta_4 x_{i} + \epsilon_i && \\
+&&      &= (\beta_0 + \beta_1) + (\beta_3 + \beta_4) x_{i} && \\
 \end{alignat*}
 $$
+
+If we blot the regression line of $z_i=0$ and $z_i=1$ respectively they will have a different intercept and slope.
+
 
 
 

@@ -52,8 +52,8 @@ Note If $z_i=1$, (treatment at level 1):
 
 $$
 \begin{alignat*}{4}
-&&y_i &= \beta_0 + \beta_1 + \beta_3 x_{i} + \beta_4 x_{i} + \epsilon_i && \\
-&&      &= (\beta_0 + \beta_1) + (\beta_3 + \beta_4) x_{i} && \\
+&&y_i &= \beta_0 + \beta_1 + \beta_2 x_{i} + \beta_3 x_{i} + \epsilon_i && \\
+&&    &= (\beta_0 + \beta_1) + (\beta_2 + \beta_3) x_{i} && \\
 \end{alignat*}
 $$
 

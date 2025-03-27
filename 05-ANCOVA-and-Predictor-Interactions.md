@@ -61,7 +61,7 @@ If we plot the regression line of $z_i=0$ and $z_i=1$ respectively, they will ha
 
 #### Significance of Interaction Term in ANCOVA ####
 
-To determine the if interaction term is needed to added to an ANCOVA model, we can perform a (partial F-test)[https://github.com/chanchishing/Linear-Regression/wiki/03-Hypothesis-Tests-of-Least-Square-Parameter-and-Model#partial-f-test-for-regression-model] on the simpler model of ANCOVA w/o interaction against the more complex ANCOVA with Interaction model.  If there is a large F-statistics and smaller p-value of the F-test, we can conclude the more complicated ANCOVA with Interaction model is needed.
+To determine the if interaction term is needed to added to an ANCOVA model, we can perform a [partial F-test](https://github.com/chanchishing/Linear-Regression/wiki/03-Hypothesis-Tests-of-Least-Square-Parameter-and-Model#partial-f-test-for-regression-model) on the simpler model of ANCOVA w/o interaction against the more complex ANCOVA with Interaction model.  If there is a large F-statistics and smaller p-value of the F-test, we can conclude the more complicated ANCOVA with Interaction model is needed.
 
 
 

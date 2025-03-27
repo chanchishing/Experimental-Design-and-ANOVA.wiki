@@ -41,5 +41,5 @@ $$
 \end{alignat*}
 $$
 
-We can perform t-test on \beta_3, if it is significant (large t-statistics, small p-value), which mean there is statistically significant interaction effect.
+We can perform t-test on $\beta_3$, if it is significant (large t-statistics, small p-value), which mean there is statistically significant interaction effect.
 

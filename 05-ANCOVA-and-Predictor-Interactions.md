@@ -37,9 +37,24 @@ To check if there is **Interaction** effect, we could add an interaction term ($
 $$
 \begin{alignat*}{4}
 &&y_i &= \beta_0 + \beta_1 z_{i} + \beta_2 x_{i} + \beta_3 z_{i}x_{i}+\epsilon_i && \\
-&&\text{where}    &\text{$\beta_3$ tell us how the effect of $x_i$ on $y_i$ differs between level of the treatment group} && \\
 \end{alignat*}
 $$
 
-We can perform t-test on $\beta_3$, if it is significant (large t-statistics, small p-value), which mean there is statistically significant interaction effect.
+Note If $z_i=0$, (treatment at base level):
+
+$$
+\begin{alignat*}{4}
+&&y_i &= \beta_0 + \beta_2 x_{i} + \epsilon_i && \\
+\end{alignat*}
+$$
+
+Note If $z_i=1$, (treatment at base level):
+
+$$
+\begin{alignat*}{4}
+&&y_i &= \beta_0 + \beta_1 + \beta_3 x_{i} + \epsilon_i && \\
+\end{alignat*}
+$$
+
+
 

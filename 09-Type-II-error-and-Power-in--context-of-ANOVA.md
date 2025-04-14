@@ -75,3 +75,15 @@ power.anova.test(groups=length(groupmeans),
                  sig.level=alpha,
                  n=NULL)
 ```
+
+### Prospective Power Analysis vs Retrospective Power Analysis
+
+***Prospective power analysis***  (also called a ***priori power analysis***) is a statistical technique used before collecting data to determine the sample size needed to detect an effect of a given size with a desired level of confidence.
+
+***Retrospective Power Analysis** is conducted after a study has been completed — typically after the data have been collected and analyzed.  It involves calculating the statistical power of the test given the observed effect size, sample size, and alpha level.
+
+Retrospective Power Analysis is controversial and often discouraged for the following reasons:
+- Redundant with p-values: If you already have the p-value and observed effect size, calculating power adds little new information.
+- Can be misleading: Post hoc power is a function of the p-value — low power is almost always found when the result is non-significant, leading to biased interpretations.
+- Better alternative: Instead of post hoc power, it’s more informative to report confidence intervals around the effect size, which show the precision and uncertainty of the estimate.
+

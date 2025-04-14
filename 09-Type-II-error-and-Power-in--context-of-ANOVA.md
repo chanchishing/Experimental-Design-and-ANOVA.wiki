@@ -7,7 +7,7 @@ $$
 && \text{Power of Test} &= P(\text{Reject } H_0|H_1) && \\
 &&                      &= 1 - P(\text{Fail to Reject } H_0|H_1) && \because P(\text{Fail to Reject } H_0) \text{ is the complement of }  P(\text{Reject } H_0) \\
 &&                      &= 1 - P(\text{Type II error}) && \because P(\text{Fail to Reject } H_0|H_1) \text{ is definition of Type II error} \\
-&&                      &= 1 - \beta && \beta \text{ is often used as short form of }P(\text{Fail to Reject } \\
+&&                      &= 1 - \beta && \beta \text{ is often used as short form of }P(\text{Fail to Reject }) \\
 \end{alignat*}
 $$
 
